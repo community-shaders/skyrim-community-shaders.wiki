@@ -412,13 +412,20 @@ The build auto-triggers from the tag push via `RELEASE_PAT`. If it is missing, c
 2.  **The build ran but failed** — check the Actions log. Common causes are shader validation errors or a flaky submodule checkout. Fix and re-run.
 3.  **Branch protection bypass not set** — if the PAT owner is not in the bypass list, the `chore(release):` push fails and no tag is created, so no build triggers. Check the `Release: Semantic Version` run log.
 
-### Nexus upload fails with permission error
+### Nexus upload fails with authentication error
 
-`unex` reports "You don't have permission to upload". The `UNEX_NEXUSMODS_SESSION_COOKIE` secret belongs to an account that does not own those mod pages. The session cookie must come from the Nexus account that owns each mod. Update the secret and re-run.
+`UNEX_APIKEY` is missing, expired, or belongs to an account that doesn't own the mod pages
+Regenerate the API key at nexusmods.com → user settings → API keys, update the `UNEX_APIKEY` repo secret
+
+### Nexus upload fails with "file_group_id is empty" or "000000"
+
+* A feature has `autoupload = true` in its `[Nexus]` ini section but `nexusfilegroupid` is not set or is a placeholder
+* Find the feature's ini file at `features/<Feature Name>/Shaders/Features/<Name>.ini` and add `nexusfilegroupid = <actual_id>` to the `[Nexus]` section
+* The file group ID is visible in the Nexus mod page URL when managing files
 
 ### Nexus upload skips a mod with "version already exists"
 
-Expected behaviour — `check_existing: true` prevents double-uploads. If you need to replace the file, do it manually through the Nexus web UI.
+Reruns are safe. If you need to replace the file, do it manually through the Nexus web UI.
 
 ### Semantic-release fails mid-run (dirty working tree or push rejected)
 
