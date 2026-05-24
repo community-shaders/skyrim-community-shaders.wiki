@@ -417,11 +417,11 @@ The build auto-triggers from the tag push via `RELEASE_PAT`. If it is missing, c
 `UNEX_APIKEY` is missing, expired, or belongs to an account that doesn't own the mod pages
 Regenerate the API key at nexusmods.com → user settings → API keys, update the `UNEX_APIKEY` repo secret
 
-### Nexus upload fails with "file_group_id is empty" or "000000"
+### Nexus upload fails with "file\_group\_id is empty" or "000000"
 
-* A feature has `autoupload = true` in its `[Nexus]` ini section but `nexusfilegroupid` is not set or is a placeholder
-* Find the feature's ini file at `features/<Feature Name>/Shaders/Features/<Name>.ini` and add `nexusfilegroupid = <actual_id>` to the `[Nexus]` section
-* The file group ID is visible in the Nexus mod page URL when managing files
+*   A feature has `autoupload = true` in its `[Nexus]` ini section but `nexusfilegroupid` is not set or is a placeholder
+*   Find the feature's ini file at `features/<Feature Name>/Shaders/Features/<Name>.ini` and add `nexusfilegroupid = <actual_id>` to the `[Nexus]` section
+*   The file group ID is visible in the Nexus mod page URL when managing files
 
 ### Nexus upload skips a mod with "version already exists"
 
