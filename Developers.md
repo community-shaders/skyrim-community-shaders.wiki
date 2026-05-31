@@ -310,9 +310,15 @@ Publishing triggers `Release: Nexus Upload Trigger`, which always runs as a **dr
 
 **7. Run the real Nexus upload**
 
-Go to **Actions → Nexus: Upload Release → Run workflow**. Enter the tag, set `dry_run: false`, and run.
+Go to **Actions → Nexus: Upload Release → Run workflow**. Enter the tag, include the v, so not `1.6.0` but `v1.6.0`, set `dry_run: false`(the text is:`If true, do not upload to Nexus; only report the planned upload`), and run.
 
 The workflow uploads core and any features with a bumped `.ini` version. Already-present versions are skipped automatically, so re-running is always safe.
+
+Any failed uploads can be manually uploaded.
+
+**8. Add the changelog to the nexus page**
+
+The current nexus API does not allow passing on changelogs, so this will need to be manually uploaded, you can just copy paste the release notes from the github release and post them into the changelog window on nexus.
 
 ***
 
@@ -382,7 +388,7 @@ This means a post-RC commit can escalate the version **only if its bump level ex
 
 **Cutting another RC before going stable is the safe approach when in doubt.** If a new commit could escalate the version, run RC again first — the new RC tag will reflect the escalated version, making the final stable version explicit and testable before you commit to it.
 
-To promote an RC to stable, follow steps 2–7 of the [Standard Release Process](#standard-release-process) — dispatch on `main` with the verified RC's SHA in `ff_target`.
+To promote an RC to stable, follow steps 2–8 of the [Standard Release Process](#standard-release-process) — dispatch on `main` with the verified RC's SHA in `ff_target`.
 
 ***
 
