@@ -337,7 +337,7 @@ Go to **Actions → Release: Hotfix Candidate → Run workflow**. Inputs:
 *   `release_line`: e.g. `1.5`. Leave empty to auto-detect the latest stable tag.
 *   `scope`: `fix-only` is the default and safest.
 *   `commits`: optional explicit SHAs to cherry-pick instead of the scope filter.
-*   `dry_run`: true to plan only.
+*   `Plan only`: true to plan only, will do a dry-run where it reports what commits will be pushed.
 
 The workflow creates `hotfix/X.Y.x` from the latest stable tag on that line if it doesn't already exist, cherry-picks eligible commits from `dev`, and opens a PR against `hotfix/X.Y.x`. Breaking changes are always skipped. Multiple fixes can be batched in one candidate by re-dispatching before merging.
 
