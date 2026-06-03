@@ -235,11 +235,26 @@ Please note the hotreload works for changes to hlsl/hlsli files. Changes to cpp 
 
 | Stage | How triggered | Notes |
 |-------|--------------|-------|
-| **1. Semantic version** | Manual — `Release: Semantic Version` | Bumps INIs, tags, creates draft release |
+| **1. Semantic version** | Manual — `Release: Semantic Version` | Bumps INIs, tags, creates draft release. On a dev→main promotion it also reconciles `dev` (see below). |
 | **2. Build artifacts** | Automatic — fires on the tag push from step 1 | Requires `RELEASE_PAT` secret to be set |
 | **3. Publish release** | Manual — edit and publish draft on GitHub | Review notes, confirm artifacts attached |
 | **4. Nexus dry run** | Automatic on publish — `Release: Nexus Upload Trigger` | Always runs as `dry_run: true`; verifies versions, does not upload |
 | **5. Nexus upload** | Manual — `Nexus: Upload Release` with `dry_run: false` | Run after reviewing dry-run output |
+
+***
+
+## Prerequisite (one-time, critical)
+
+The release App (`community-shaders-release-bot`) must be in the **"Allow specified actors to bypass required pull requests"** list for **both `main` and `dev`**.
+
+The app token alone cannot bypass the "Require a pull request before merging" rule — that is a separate control from "Allow force pushes." If the App is missing from a branch's bypass list, the workflow's fast-forward push fails with:
+
+```
+remote: error: GH006: Protected branch update failed for refs/heads/main.
+remote: - Changes must be made through a pull request.
+```
+
+To set it: **Settings → Branches → `<branch>` → Require a pull request before merging → "Allow specified actors to bypass required pull requests" → add `community-shaders-release-bot`.** Repeat for both `main` and `dev`.
 
 ***
 
@@ -251,9 +266,15 @@ Please note the hotreload works for changes to hlsl/hlsli files. Changes to cpp 
 | `dev`          | Integration / RC                      | `vX.Y.Z-rc.N` prereleases                     |
 | `hotfix/X.Y.x` | Maintenance for **older** release lines | `vX.Y.Z` on the `X.Y` channel               |
 
-`semantic-release` infers behavior from the branch the workflow is dispatched on. There is no `release_type` input. `hotfix/X.Y.x` is only valid once `main` has shipped a release on a newer minor/major — to patch the current line, use the "Patch current line" flow below, not the hotfix workflow.
+`semantic-release` infers behavior from the branch the workflow is dispatched on (channels defined in `.releaserc.js`). There is no `release_type` input. `hotfix/X.Y.x` is only valid once `main` has shipped a release on a newer minor/major — to patch the *current* line, use the "Patch Release Process" flow below (promote on `main`), not a direct dispatch on the hotfix branch.
 
-`main` and `dev` stay aligned by **fast-forwards only** — no rebases of shared branches, no back-merges, no force pushes. The `Release: Semantic Version` workflow takes care of both FF directions at promotion time.
+### The branch lineage invariant (relaxed)
+
+`main` becomes an ancestor of `dev` **at each minor/major promotion** — *not* after every single release. Current-line hotfixes intentionally let `main` diverge from `dev` until the next promotion folds them back in with a single **ancestry-only merge**.
+
+`dev` is **never rewritten** — no rebases of shared branches, no force pushes. The reconcile at promotion time is a normal merge commit fast-forwarded onto `dev`, never a history rewrite. This is safe because a dev→main promotion is always a minor/major (it carries a `feat`/breaking change), so `dev`'s next version is always above any interim patch — there is no version collision.
+
+> The old behavior — rebase-reconciling `dev` (force-push) after every hotfix, plus an auto-rebase-open-PRs workflow — has been **removed**. It rewrote `dev` history (breaking every open PR) and was blocked by `dev`'s force-push protection anyway. The merge-at-promotion reconcile replaces it.
 
 ***
 
@@ -277,22 +298,23 @@ All commits that should ship must be on `dev`. Semantic-release reads convention
 
 **2. Cut a final RC for confirmation (recommended)**
 
-Go to **Actions → Release: Semantic Version → Run workflow**, branch `dev`, leave `ff_target` empty. This produces `vX.Y.Z-rc.N` and confirms the version stable will produce. Install and verify.
+Go to **Actions → Release: Semantic Version → Run workflow**, branch `dev`, leave `ff_target` empty. This produces `vX.Y.Z-rc.N` and confirms the version stable will produce. Install and verify. (No effect on `main`.)
 
 **3. Promote dev → main**
 
 Copy the SHA of the verified RC (or `dev`'s current HEAD). Go to **Actions → Release: Semantic Version → Run workflow**, branch `main`, paste the SHA into the `ff_target` input.
 
-The workflow will:
+The workflow runs, in order:
 
-*   Fast-forward `main` to that SHA (no PR, no merge commit)
-*   Auto-bump any feature `.ini` versions whose shaders or code changed since the last stable tag
-*   Run `semantic-release`, which determines the next stable version (e.g. `v1.6.0`)
-*   Update `CMakeLists.txt` and commit `chore(release):` back to `main`
-*   Push the new tag (`v1.6.0`) and create a draft GitHub release with auto-generated notes
-*   Fast-forward `dev` to absorb the release commit so the two branches reconverge
+1.  **Reconcile `dev` (merge pre-step).** If interim hotfixes have made `main` *not* an ancestor of `dev`, the workflow checks out `dev` at `ff_target` and merges `main` into it — a single **ancestry-only** merge commit. The merge tree is asserted to equal `dev`'s tree (version-bump files — `CMakeLists.txt` and `features/**/Shaders/Features/*.ini` — are resolved to `dev`'s values). **Any change on `main` outside that version-file allowlist hard-fails the run before any push** — that is the tripwire for a non-`dev`-sourced commit having landed on `main`. The merge is **fast-forward pushed onto `dev`** (no force; the App's PR-bypass authorizes it), and the promotion **retargets** to this merge commit. If `main` is already an ancestor of `dev`, this step is a no-op.
+2.  **Fast-forward `main`** to the (possibly retargeted) commit — no PR, no merge commit on `main`.
+3.  Auto-bump any feature `.ini` versions whose shaders or code changed since the last stable tag.
+4.  Run `semantic-release`, which determines the next stable version (e.g. `v1.6.0`), updates `CMakeLists.txt`, and commits `chore(release):` back to `main`.
+5.  Push the new tag (`v1.6.0`) and create a draft GitHub release with auto-generated notes.
+6.  **Dedup release notes (best-effort).** Strip from the new release's notes any fix already shipped in an interim hotfix on the current line (matched via `cherry picked from commit` trailers and PR numbers), so entries aren't duplicated. This step never fails the run.
+7.  **Fast-forward `dev`** to absorb the `chore(release):` commit so the two branches reconverge.
 
-If `dev` was pushed to during the promotion, the dev FF is skipped with a warning and a one-line manual-reconcile snippet appears in the run summary.
+`dev` is never rewritten at any step.
 
 **4. Wait for the build to complete**
 
@@ -339,7 +361,7 @@ Go to **Actions → Release: Hotfix Candidate → Run workflow**. Inputs:
 *   `commits`: optional explicit SHAs to cherry-pick instead of the scope filter.
 *   `Plan only`: true to plan only, will do a dry-run where it reports what commits will be pushed.
 
-The workflow creates `hotfix/X.Y.x` from the latest stable tag on that line if it doesn't already exist, cherry-picks eligible commits from `dev`, and opens a PR against `hotfix/X.Y.x`. Breaking changes are always skipped. Multiple fixes can be batched in one candidate by re-dispatching before merging.
+The workflow creates `hotfix/X.Y.x` from the latest stable tag on that line if it doesn't already exist, cherry-picks eligible commits from `dev` (with `-x`, so each carries a `cherry picked from commit` trailer), and opens a PR against `hotfix/X.Y.x`. Breaking changes are always skipped. Multiple fixes can be batched in one candidate by re-dispatching before merging.
 
 **3. Install the prerelease and verify**
 
@@ -351,11 +373,17 @@ Standard PR merge against `hotfix/X.Y.x`. Don't squash.
 
 **5. Cut the release** — branches depending on whether you're patching the **current** stable line or an **older** line:
 
-*   **Current line** (`main` is still on `X.Y`): dispatch **Release: Semantic Version**, branch `main`, paste the tip SHA of `hotfix/X.Y.x` into `ff_target`. The workflow fast-forwards `main` to that SHA, runs semantic-release to cut `vX.Y.Z+1`, and publishes a draft release. The dev FF-reconcile is automatically skipped — the cherry-picked commits on main have new SHAs, so semantic-release's patch-id-dedup will collapse the duplicates when dev next merges to main.
+*   **Current line** (`main` is still on `X.Y`): dispatch **Release: Semantic Version**, branch `main`, with `ff_target` set to the **hotfix-staging tip** — the *second parent* of the candidate merge commit, **not** the `hotfix/X.Y.x` tip (which is a merge commit `main`'s protection rejects):
+
+    ```bash
+    git rev-parse origin/hotfix/X.Y.x^2
+    ```
+
+    The workflow fast-forwards `main` to that SHA, runs semantic-release to cut `vX.Y.Z+1`, and publishes a draft release. **`dev` is not touched** — the dev reconcile is intentionally skipped for hotfix-source promotions. `dev` is reconciled at the *next* minor/major promotion via the merge pre-step (which folds these cherry-picked commits — and their `chore(release):` bump — into `dev`'s ancestry, version files resolved to `dev`).
 
 *   **Older line** (`main` has shipped a newer minor/major): dispatch **Release: Semantic Version**, branch `hotfix/X.Y.x`, leave `ff_target` empty. Semantic-release sees the latest stable on the `X.Y` channel as the baseline and produces the next patch.
 
-**6. Build, publish, Nexus** — same as steps 4–7 of the [Standard Release Process](#standard-release-process).
+**6. Build, publish, Nexus** — same as steps 4–8 of the [Standard Release Process](#standard-release-process).
 
 **7. Clean up**
 
@@ -368,7 +396,7 @@ The `hotfix/X.Y.x` branch can be left in place for future patches on the same li
 RC releases let you ship a pre-release for testing before committing to a stable version.
 
 *   Go to **Actions → Release: Semantic Version → Run workflow**, branch `dev`, leave `ff_target` empty.
-*   Semantic-release creates a pre-release tag like `v1.6.0-rc.1`, then `v1.6.0-rc.2` on the next run, etc.
+*   Semantic-release creates a pre-release tag like `v1.6.0-rc.1`, then `v1.6.0-rc.2` on the next run, etc. **No effect on `main`.**
 *   RC tags are pre-releases — `Release: Nexus Upload Trigger` skips them (only stable tags, those without `-`, are uploaded).
 *   `Release: Build Artifacts` fires automatically on the RC tag push — same as stable releases.
 
@@ -416,7 +444,13 @@ The build auto-triggers from the tag push via `RELEASE_PAT`. If it is missing, c
 
 1.  **`RELEASE_PAT` is expired or missing** — the most common cause. Regenerate the token, update the repo secret, and manually trigger **Actions → Release: Build Artifacts** on the tag to recover this release.
 2.  **The build ran but failed** — check the Actions log. Common causes are shader validation errors or a flaky submodule checkout. Fix and re-run.
-3.  **Branch protection bypass not set** — if the PAT owner is not in the bypass list, the `chore(release):` push fails and no tag is created, so no build triggers. Check the `Release: Semantic Version` run log.
+3.  **App bypass not set** — if the release App is not in the PR-bypass list for the branch being released, the `chore(release):` push fails and no tag is created, so no build triggers. Check the `Release: Semantic Version` run log and confirm the App is in the bypass list for **both `main` and `dev`** (see [Prerequisite](#prerequisite-one-time-critical)).
+
+### Promotion hard-fails with "main carries non-dev-sourced changes outside the version-file allowlist"
+
+The merge pre-step (dev→main promotion) merged `main` into `dev` and found a change on `main` that is **not** a version-file bump and **not** present on `dev`. This is the intentional tripwire: something landed directly on `main` that never came from `dev` (a manual hotfix commit, an out-of-band edit, etc.).
+
+The run mutates nothing — all assertions precede the first push. Reconcile manually: get that commit onto `dev` (cherry-pick or PR), then re-dispatch the promotion. The allowlist is `CMakeLists.txt` and `features/**/Shaders/Features/*.ini`; only those paths may legitimately differ between `main` and `dev` at promotion time.
 
 ### Nexus upload fails with authentication error
 
@@ -439,15 +473,21 @@ The feature version auto-bump step may have produced a conflict, or the bot acco
 
 ### "The release X.Y.Z on branch hotfix/X.Y.x cannot be published as it is out of range"
 
-Semantic-release's maintenance-branch contract: `hotfix/X.Y.x` is only valid once `main` has shipped a release on a newer minor or major. If `main` is still on the same line as the hotfix branch, the maintenance range is empty and semantic-release refuses to publish. Use [Patch Current Line](#patch-current-line) instead — cherry-pick the fix to `main` and release from `main`.
+Semantic-release's maintenance-branch contract: `hotfix/X.Y.x` is only valid once `main` has shipped a release on a newer minor or major. If `main` is still on the same line as the hotfix branch, the maintenance range is empty and semantic-release refuses to publish. Use the [Patch Release Process](#patch-release-process-any-line) **current-line** flow instead — promote on `main` with `ff_target = $(git rev-parse origin/hotfix/X.Y.x^2)`.
 
-### `ff_target` rejected with "not an ancestor"
+### `ff_target` rejected with "not a fast-forward of main" (hotfix-staging source)
 
-The promotion mode validates that `main` is an ancestor of `ff_target` *and* `ff_target` is an ancestor of `dev`. If either check fails, `main` and `dev` have diverged — usually because something landed directly on `main` (a current-line patch) that hasn't been reconciled back to `dev`. Reconcile first: `git fetch && git checkout dev && git merge --ff-only origin/main && git push`. If `dev` no longer FF's main, you'll need to manually merge or resolve.
+Hotfix-source promotions still require a clean fast-forward: `main` must be an ancestor of `ff_target`. You likely passed the `hotfix/X.Y.x` tip (a merge commit) instead of its second parent. Use:
+
+```bash
+git rev-parse origin/hotfix/X.Y.x^2
+```
+
+> Note: **dev-source** promotions no longer require `main` to be an ancestor of `ff_target`. A diverged `main` (from interim hotfixes) is expected and is resolved automatically by the merge pre-step. The validation only enforces that `ff_target` is reachable from `dev`.
 
 ### Draft release has wrong or missing release notes
 
-Edit the draft release body directly on GitHub before publishing. The notes are generated from conventional commits; you can add context, screenshots, or upgrade instructions by hand.
+Edit the draft release body directly on GitHub before publishing. The notes are generated from conventional commits; you can add context, screenshots, or upgrade instructions by hand. (The best-effort dedup step only removes already-shipped interim-hotfix entries; it never adds or rewrites other lines.)
 
 ### RC artifacts are stale when promoting to stable
 
@@ -462,4 +502,4 @@ Hotfix branches represent a **maintenance line**, not a single patch:
     hotfix/1.5.x   ← correct (the 1.5 line)
     hotfix/1.5.1   ← wrong (semantic-release won't match this)
 
-See [Patch Release Process](#patch-release-process-any-line) for how patches are cut on either the current line (via `ff_target` into `main`) or an older line (semantic-release directly on `hotfix/X.Y.x`).
+See [Patch Release Process](#patch-release-process-any-line) for how patches are cut on either the current line (via `ff_target = origin/hotfix/X.Y.x^2` into `main`) or an older line (semantic-release directly on `hotfix/X.Y.x`).
