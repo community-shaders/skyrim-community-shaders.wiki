@@ -249,10 +249,8 @@ The release App (`community-shaders-release-bot`) must be in the **"Allow specif
 
 The app token alone cannot bypass the "Require a pull request before merging" rule — that is a separate control from "Allow force pushes." If the App is missing from a branch's bypass list, the workflow's fast-forward push fails with:
 
-```
-remote: error: GH006: Protected branch update failed for refs/heads/main.
-remote: - Changes must be made through a pull request.
-```
+    remote: error: GH006: Protected branch update failed for refs/heads/main.
+    remote: - Changes must be made through a pull request.
 
 To set it: **Settings → Branches → `<branch>` → Require a pull request before merging → "Allow specified actors to bypass required pull requests" → add `community-shaders-release-bot`.** Repeat for both `main` and `dev`.
 
