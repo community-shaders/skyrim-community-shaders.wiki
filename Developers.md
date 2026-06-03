@@ -347,7 +347,7 @@ PR checks build the candidate and publish a `vX.Y.Z-prNNNN` prerelease. Install 
 
 **4. Merge the candidate PR**
 
-Standard PR merge against `hotfix/X.Y.x`.
+Standard PR merge against `hotfix/X.Y.x`. Don't squash.
 
 **5. Cut the release** — branches depending on whether you're patching the **current** stable line or an **older** line:
 
