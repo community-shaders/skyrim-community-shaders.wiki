@@ -2,7 +2,7 @@
 DEBUG INFORMATION (hidden):
 -->
 
-# Buffer Table (generated on 2026-08-12 18:49:34)
+# Buffer Table (generated on 2026-08-12 19:02:52)
 
 |Register|Feature|                     Type                     |                     Name                    |                                                                                                                                          File                                                                                                                                          |Shaders|                                 Struct Analysis                                |
 |--------|-------|----------------------------------------------|---------------------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-------|--------------------------------------------------------------------------------|
@@ -2226,7 +2226,7 @@ DEBUG INFORMATION (hidden):
 
 ## HLSL `WaterNormalData` (Water.hlsl)
 
-**HLSL File:** [skyrim-community-shaders/build/ALL/aio/Shaders/Water.hlsl:627](https://github.com/doodlum/skyrim-community-shaders/blob/dev/skyrim-community-shaders/build/ALL/aio/Shaders/Water.hlsl#L627)
+**HLSL File:** [skyrim-community-shaders/build/ALL/aio/Shaders/Water.hlsl:622](https://github.com/doodlum/skyrim-community-shaders/blob/dev/skyrim-community-shaders/build/ALL/aio/Shaders/Water.hlsl#L622)
 
 **No matching C++ struct found**
 
