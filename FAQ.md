@@ -1,6 +1,9 @@
 # Notice
 
-This FAQ has been moved to the [Modding.wiki](https://modding.wiki/en/skyrim/developers/community-shaders/faq). Please go to that page for the most up to date information. The following information is only provided for archive purposes, it is not up to date.
+**This FAQ has been moved to the [Modding.wiki](https://modding.wiki/en/skyrim/developers/community-shaders/faq). Please go to that page for the most up to date information. The following information is only provided for archive purposes, it is not up to date.**
+
+<details>
+  <summary>Archive</summary>
 
 # Installation & compatibility
 
@@ -312,4 +315,6 @@ For nVidia users also make sure that in nVidia control panel the option 'Antiali
   <p>Earlier versions of CS had a special feature for tree LoD lighting which used "complex" texture with diffuse textures in the upper half and normal map texturs in the lower half. Therefore, it was suggested to activate this in Dyndolod. With the unified shader model, this is not required anymore. Hence if you have changed it earlier, make sure that you have set configuration value set like this: <br>
 TexGen_SSE.ini:   TreeNormalMaps=0<br>
 Dyndolod_SSE.ini: TreeLODComplexAtlas=0</p>
+</details>
+
 </details>
