@@ -2,7 +2,7 @@
 DEBUG INFORMATION (hidden):
 -->
 
-# Buffer Table (generated on 2026-09-24 12:50:50)
+# Buffer Table (generated on 2026-09-24 12:51:00)
 
 |Register|Feature|                     Type                     |                     Name                    |                                                                                                                                          File                                                                                                                                          |Shaders|                                 Struct Analysis                                |
 |--------|-------|----------------------------------------------|---------------------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-------|--------------------------------------------------------------------------------|
@@ -2372,7 +2372,7 @@ DEBUG INFORMATION (hidden):
 
 ## HLSL `DirectContext` (LightingCommon.hlsli)
 
-**HLSL File:** [skyrim-community-shaders/build/ALL/aio/Shaders/Common/LightingCommon.hlsli:4](https://github.com/doodlum/skyrim-community-shaders/blob/dev/skyrim-community-shaders/build/ALL/aio/Shaders/Common/LightingCommon.hlsli#L4)
+**HLSL File:** [skyrim-community-shaders/build/ALL/aio/Shaders/Common/LightingCommon.hlsli:12](https://github.com/doodlum/skyrim-community-shaders/blob/dev/skyrim-community-shaders/build/ALL/aio/Shaders/Common/LightingCommon.hlsli#L12)
 
 **No matching C++ struct found**
 
@@ -2385,7 +2385,7 @@ DEBUG INFORMATION (hidden):
 
 ## HLSL `IndirectContext` (LightingCommon.hlsli)
 
-**HLSL File:** [skyrim-community-shaders/build/ALL/aio/Shaders/Common/LightingCommon.hlsli:25](https://github.com/doodlum/skyrim-community-shaders/blob/dev/skyrim-community-shaders/build/ALL/aio/Shaders/Common/LightingCommon.hlsli#L25)
+**HLSL File:** [skyrim-community-shaders/build/ALL/aio/Shaders/Common/LightingCommon.hlsli:33](https://github.com/doodlum/skyrim-community-shaders/blob/dev/skyrim-community-shaders/build/ALL/aio/Shaders/Common/LightingCommon.hlsli#L33)
 
 **No matching C++ struct found**
 
@@ -2398,7 +2398,7 @@ DEBUG INFORMATION (hidden):
 
 ## HLSL `DirectLightingOutput` (LightingCommon.hlsli)
 
-**HLSL File:** [skyrim-community-shaders/build/ALL/aio/Shaders/Common/LightingCommon.hlsli:32](https://github.com/doodlum/skyrim-community-shaders/blob/dev/skyrim-community-shaders/build/ALL/aio/Shaders/Common/LightingCommon.hlsli#L32)
+**HLSL File:** [skyrim-community-shaders/build/ALL/aio/Shaders/Common/LightingCommon.hlsli:40](https://github.com/doodlum/skyrim-community-shaders/blob/dev/skyrim-community-shaders/build/ALL/aio/Shaders/Common/LightingCommon.hlsli#L40)
 
 **No matching C++ struct found**
 
@@ -2411,7 +2411,7 @@ DEBUG INFORMATION (hidden):
 
 ## HLSL `IndirectLobeWeights` (LightingCommon.hlsli)
 
-**HLSL File:** [skyrim-community-shaders/build/ALL/aio/Shaders/Common/LightingCommon.hlsli:42](https://github.com/doodlum/skyrim-community-shaders/blob/dev/skyrim-community-shaders/build/ALL/aio/Shaders/Common/LightingCommon.hlsli#L42)
+**HLSL File:** [skyrim-community-shaders/build/ALL/aio/Shaders/Common/LightingCommon.hlsli:50](https://github.com/doodlum/skyrim-community-shaders/blob/dev/skyrim-community-shaders/build/ALL/aio/Shaders/Common/LightingCommon.hlsli#L50)
 
 **No matching C++ struct found**
 
@@ -2424,7 +2424,7 @@ DEBUG INFORMATION (hidden):
 
 ## HLSL `MaterialProperties` (LightingCommon.hlsli)
 
-**HLSL File:** [skyrim-community-shaders/build/ALL/aio/Shaders/Common/LightingCommon.hlsli:59](https://github.com/doodlum/skyrim-community-shaders/blob/dev/skyrim-community-shaders/build/ALL/aio/Shaders/Common/LightingCommon.hlsli#L59)
+**HLSL File:** [skyrim-community-shaders/build/ALL/aio/Shaders/Common/LightingCommon.hlsli:67](https://github.com/doodlum/skyrim-community-shaders/blob/dev/skyrim-community-shaders/build/ALL/aio/Shaders/Common/LightingCommon.hlsli#L67)
 
 **No matching C++ struct found**
 
