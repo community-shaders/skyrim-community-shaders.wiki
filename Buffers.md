@@ -2,7 +2,7 @@
 DEBUG INFORMATION (hidden):
 -->
 
-# Buffer Table (generated on 2026-10-12 14:24:31)
+# Buffer Table (generated on 2026-10-12 22:23:51)
 
 |Register|Feature|                     Type                     |                      Name                      |                                                                                                                                          File                                                                                                                                          |Shaders|                                 Struct Analysis                                |
 |--------|-------|----------------------------------------------|------------------------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-------|--------------------------------------------------------------------------------|
@@ -40,6 +40,7 @@ DEBUG INFORMATION (hidden):
 |   b0   |       |                   `cbuffer`                  |                  UpscalingData                 |                           [skyrim-community-shaders/build/ALL/aio/Shaders/Upscaling/EncodeTexturesCS.hlsl:3](https://github.com/doodlum/skyrim-community-shaders/blob/dev/skyrim-community-shaders/build/ALL/aio/Shaders/Upscaling/EncodeTexturesCS.hlsl#L3)                           | P+V+VR|              [Unmatched](#hlsl-upscalingdata-encodetexturescshlsl)             |
 |   b0   |       |                   `cbuffer`                  |                 VolumetricFogCB                |          [skyrim-community-shaders/build/ALL/aio/Shaders/ExponentialHeightFog/VolumetricFogCSCommon.hlsli:6](https://github.com/doodlum/skyrim-community-shaders/blob/dev/skyrim-community-shaders/build/ALL/aio/Shaders/ExponentialHeightFog/VolumetricFogCSCommon.hlsli#L6)          | P+V+VR|          [Unmatched](#hlsl-volumetricfogcb-volumetricfogcscommonhlsli)         |
 |   b1   |       |                   `cbuffer`                  |                   CullBucket                   |                   [skyrim-community-shaders/build/ALL/aio/Shaders/GrassOptimizations/GrassCullingCS.hlsl:42](https://github.com/doodlum/skyrim-community-shaders/blob/dev/skyrim-community-shaders/build/ALL/aio/Shaders/GrassOptimizations/GrassCullingCS.hlsl#L42)                   | P+V+VR|                [Unmatched](#hlsl-cullbucket-grasscullingcshlsl)                |
+|   b1   |       |                   `cbuffer`                  |               EngineLocalShadowCB              | [skyrim-community-shaders/build/ALL/aio/Shaders/ExponentialHeightFog/VolumetricFogLightScatteringCS.hlsl:23](https://github.com/doodlum/skyrim-community-shaders/blob/dev/skyrim-community-shaders/build/ALL/aio/Shaders/ExponentialHeightFog/VolumetricFogLightScatteringCS.hlsl#L23) | P+V+VR|    [Unmatched](#hlsl-enginelocalshadowcb-volumetricfoglightscatteringcshlsl)   |
 |   b1   |       |                   `cbuffer`                  |                    PerFrame                    |                       [skyrim-community-shaders/build/ALL/aio/Shaders/ScreenSpaceShadows/RaymarchCS.hlsl:16](https://github.com/doodlum/skyrim-community-shaders/blob/dev/skyrim-community-shaders/build/ALL/aio/Shaders/ScreenSpaceShadows/RaymarchCS.hlsl#L16)                       | P+V+VR|                   [Unmatched](#hlsl-perframe-raymarchcshlsl)                   |
 |   b1   |       |                   `cbuffer`                  |                   PerFrameSSS                  |                     [skyrim-community-shaders/build/ALL/aio/Shaders/SubsurfaceScattering/SSSCommon.hlsli:12](https://github.com/doodlum/skyrim-community-shaders/blob/dev/skyrim-community-shaders/build/ALL/aio/Shaders/SubsurfaceScattering/SSSCommon.hlsli#L12)                     | P+V+VR|                  [Unmatched](#hlsl-perframesss-ssscommonhlsli)                 |
 |   b1   |       |                   `cbuffer`                  |                   PerMaterial                  |                                             [skyrim-community-shaders/build/ALL/aio/Shaders/Effect.hlsl:432](https://github.com/doodlum/skyrim-community-shaders/blob/dev/skyrim-community-shaders/build/ALL/aio/Shaders/Effect.hlsl#L432)                                             | P+V+VR|                    [Unmatched](#hlsl-permaterial-effecthlsl)                   |
@@ -656,7 +657,7 @@ DEBUG INFORMATION (hidden):
 |   t96  |       |              `Texture2D<float4>`             |              TexLandTHDisp4Sampler             |                                           [skyrim-community-shaders/build/ALL/aio/Shaders/Lighting.hlsl:417](https://github.com/doodlum/skyrim-community-shaders/blob/dev/skyrim-community-shaders/build/ALL/aio/Shaders/Lighting.hlsl#L417)                                           | P+V+VR|                                                                                |
 |   t97  |       |              `Texture2D<float4>`             |              TexLandTHDisp5Sampler             |                                           [skyrim-community-shaders/build/ALL/aio/Shaders/Lighting.hlsl:418](https://github.com/doodlum/skyrim-community-shaders/blob/dev/skyrim-community-shaders/build/ALL/aio/Shaders/Lighting.hlsl#L418)                                           | P+V+VR|                                                                                |
 |   t98  |       |`StructuredBuffer<DirectionalShadowLightData>`|             DirectionalShadowLights            |                              [skyrim-community-shaders/build/ALL/aio/Shaders/Common/ShadowSampling.hlsli:34](https://github.com/doodlum/skyrim-community-shaders/blob/dev/skyrim-community-shaders/build/ALL/aio/Shaders/Common/ShadowSampling.hlsli#L34)                              | P+V+VR|        [Unmatched](#hlsl-directionalshadowlightdata-shadowsamplinghlsli)       |
-|   t98  |       |`StructuredBuffer<DirectionalShadowLightData>`|             DirectionalShadowLights            | [skyrim-community-shaders/build/ALL/aio/Shaders/ExponentialHeightFog/VolumetricFogLightScatteringCS.hlsl:33](https://github.com/doodlum/skyrim-community-shaders/blob/dev/skyrim-community-shaders/build/ALL/aio/Shaders/ExponentialHeightFog/VolumetricFogLightScatteringCS.hlsl#L33) | P+V+VR|[Unmatched](#hlsl-directionalshadowlightdata-volumetricfoglightscatteringcshlsl)|
+|   t98  |       |`StructuredBuffer<DirectionalShadowLightData>`|             DirectionalShadowLights            | [skyrim-community-shaders/build/ALL/aio/Shaders/ExponentialHeightFog/VolumetricFogLightScatteringCS.hlsl:39](https://github.com/doodlum/skyrim-community-shaders/blob/dev/skyrim-community-shaders/build/ALL/aio/Shaders/ExponentialHeightFog/VolumetricFogLightScatteringCS.hlsl#L39) | P+V+VR|[Unmatched](#hlsl-directionalshadowlightdata-volumetricfoglightscatteringcshlsl)|
 |   u0   |       |             `RWTexture2D<float>`             |               BlendedDepthTexture              |                           [skyrim-community-shaders/build/ALL/aio/Shaders/TerrainBlending/DepthBlend.hlsl:1](https://github.com/doodlum/skyrim-community-shaders/blob/dev/skyrim-community-shaders/build/ALL/aio/Shaders/TerrainBlending/DepthBlend.hlsl#L1)                           | P+V+VR|                                                                                |
 |   u0   |       |             `RWTexture2D<float4>`            |                    Collision                   |                    [skyrim-community-shaders/build/ALL/aio/Shaders/GrassCollision/CollisionUpdateCS.hlsl:30](https://github.com/doodlum/skyrim-community-shaders/blob/dev/skyrim-community-shaders/build/ALL/aio/Shaders/GrassCollision/CollisionUpdateCS.hlsl#L30)                    | P+V+VR|                                                                                |
 |   u0   |       |                   `Buffer`                   |                    Compacted                   |                   [skyrim-community-shaders/build/ALL/aio/Shaders/GrassOptimizations/GrassCullingCS.hlsl:68](https://github.com/doodlum/skyrim-community-shaders/blob/dev/skyrim-community-shaders/build/ALL/aio/Shaders/GrassOptimizations/GrassCullingCS.hlsl#L68)                   | P+V+VR|                                                                                |
@@ -2088,6 +2089,19 @@ DEBUG INFORMATION (hidden):
 
 ***
 
+## HLSL `EngineLocalShadowCB` (VolumetricFogLightScatteringCS.hlsl)
+
+**HLSL File:** [skyrim-community-shaders/build/ALL/aio/Shaders/ExponentialHeightFog/VolumetricFogLightScatteringCS.hlsl:23](https://github.com/doodlum/skyrim-community-shaders/blob/dev/skyrim-community-shaders/build/ALL/aio/Shaders/ExponentialHeightFog/VolumetricFogLightScatteringCS.hlsl#L23)
+
+**No matching C++ struct found**
+
+### Summary:
+
+*   Total HLSL Fields: 1
+*   Status: Unmatched
+
+***
+
 ## HLSL `PerFrameCB` (CollisionUpdateCS.hlsl)
 
 **HLSL File:** [skyrim-community-shaders/build/ALL/aio/Shaders/GrassCollision/CollisionUpdateCS.hlsl:5](https://github.com/doodlum/skyrim-community-shaders/blob/dev/skyrim-community-shaders/build/ALL/aio/Shaders/GrassCollision/CollisionUpdateCS.hlsl#L5)
@@ -2532,7 +2546,7 @@ DEBUG INFORMATION (hidden):
 
 ## HLSL `DirectionalShadowLightData` (VolumetricFogLightScatteringCS.hlsl)
 
-**HLSL File:** [skyrim-community-shaders/build/ALL/aio/Shaders/ExponentialHeightFog/VolumetricFogLightScatteringCS.hlsl:25](https://github.com/doodlum/skyrim-community-shaders/blob/dev/skyrim-community-shaders/build/ALL/aio/Shaders/ExponentialHeightFog/VolumetricFogLightScatteringCS.hlsl#L25)
+**HLSL File:** [skyrim-community-shaders/build/ALL/aio/Shaders/ExponentialHeightFog/VolumetricFogLightScatteringCS.hlsl:31](https://github.com/doodlum/skyrim-community-shaders/blob/dev/skyrim-community-shaders/build/ALL/aio/Shaders/ExponentialHeightFog/VolumetricFogLightScatteringCS.hlsl#L31)
 
 **No matching C++ struct found**
 
