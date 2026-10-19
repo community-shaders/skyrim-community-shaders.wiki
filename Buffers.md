@@ -2,7 +2,7 @@
 DEBUG INFORMATION (hidden):
 -->
 
-# Buffer Table (generated on 2026-10-19 09:55:16)
+# Buffer Table (generated on 2026-10-19 11:14:48)
 
 |Register|Feature|                     Type                     |                      Name                      |                                                                                                                                            File                                                                                                                                            |Shaders|                                 Struct Analysis                                |
 |--------|-------|----------------------------------------------|------------------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-------|--------------------------------------------------------------------------------|
@@ -142,7 +142,7 @@ DEBUG INFORMATION (hidden):
 |   b4   |       |                   `cbuffer`                  |                    PerShader                   |                                   [skyrim-community-shaders/build/ALL/aio/Shaders/Common/Permutation.hlsli:99](https://github.com/doodlum/skyrim-community-shaders/blob/dev/skyrim-community-shaders/build/ALL/aio/Shaders/Common/Permutation.hlsli#L99)                                   | P+V+VR|                  [Unmatched](#hlsl-pershader-permutationhlsli)                 |
 |   b5   |       |                   `cbuffer`                  |             GrassCollisionPerFrame             |                         [skyrim-community-shaders/build/ALL/aio/Shaders/GrassCollision/GrassCollision.hlsli:5](https://github.com/doodlum/skyrim-community-shaders/blob/dev/skyrim-community-shaders/build/ALL/aio/Shaders/GrassCollision/GrassCollision.hlsli#L5)                         | P+V+VR|          [Unmatched](#hlsl-grasscollisionperframe-grasscollisionhlsli)         |
 |   b5   |       |                   `cbuffer`                  |                   SharedData                   |                                    [skyrim-community-shaders/build/ALL/aio/Shaders/Common/SharedData.hlsli:13](https://github.com/doodlum/skyrim-community-shaders/blob/dev/skyrim-community-shaders/build/ALL/aio/Shaders/Common/SharedData.hlsli#L13)                                    | P+V+VR|                  [Unmatched](#hlsl-shareddata-shareddatahlsli)                 |
-|   b6   |       |                   `cbuffer`                  |                   FeatureData                  |                                   [skyrim-community-shaders/build/ALL/aio/Shaders/Common/SharedData.hlsli:479](https://github.com/doodlum/skyrim-community-shaders/blob/dev/skyrim-community-shaders/build/ALL/aio/Shaders/Common/SharedData.hlsli#L479)                                   | P+V+VR|                                                                                |
+|   b6   |       |                   `cbuffer`                  |                   FeatureData                  |                                   [skyrim-community-shaders/build/ALL/aio/Shaders/Common/SharedData.hlsli:481](https://github.com/doodlum/skyrim-community-shaders/blob/dev/skyrim-community-shaders/build/ALL/aio/Shaders/Common/SharedData.hlsli#L481)                                   | P+V+VR|                                                                                |
 |   b7   |       |                   `cbuffer`                  |                 SkinPerGeometry                |                                            [skyrim-community-shaders/build/ALL/aio/Shaders/Skin/Skin.hlsli:21](https://github.com/doodlum/skyrim-community-shaders/blob/dev/skyrim-community-shaders/build/ALL/aio/Shaders/Skin/Skin.hlsli#L21)                                            | P+V+VR|                  [Unmatched](#hlsl-skinpergeometry-skinhlsli)                  |
 |   b7   |       |                   `cbuffer`                  |                       cb7                      |                                             [skyrim-community-shaders/build/ALL/aio/Shaders/RunGrass.hlsl:117](https://github.com/doodlum/skyrim-community-shaders/blob/dev/skyrim-community-shaders/build/ALL/aio/Shaders/RunGrass.hlsl#L117)                                             | P+V+VR|                       [Unmatched](#hlsl-cb7-rungrasshlsl)                      |
 |   b8   |       |                   `cbuffer`                  |                       cb8                      |                                             [skyrim-community-shaders/build/ALL/aio/Shaders/RunGrass.hlsl:122](https://github.com/doodlum/skyrim-community-shaders/blob/dev/skyrim-community-shaders/build/ALL/aio/Shaders/RunGrass.hlsl#L122)                                             | P+V+VR|                       [Unmatched](#hlsl-cb8-rungrasshlsl)                      |
@@ -589,7 +589,7 @@ DEBUG INFORMATION (hidden):
 |   t15  |       |              `Texture2D<float4>`             |             TexLandLodNoiseSampler             |                                             [skyrim-community-shaders/build/ALL/aio/Shaders/Lighting.hlsl:505](https://github.com/doodlum/skyrim-community-shaders/blob/dev/skyrim-community-shaders/build/ALL/aio/Shaders/Lighting.hlsl#L505)                                             | P+V+VR|                                                                                |
 |   t15  |       |              `Texture2D<float4>`             |                  TintMask15Tex                 |                                          [skyrim-community-shaders/build/ALL/aio/Shaders/ISAlphaBlend.hlsl:43](https://github.com/doodlum/skyrim-community-shaders/blob/dev/skyrim-community-shaders/build/ALL/aio/Shaders/ISAlphaBlend.hlsl#L43)                                          | P+V+VR|                                                                                |
 |   t16  |       |              `Texture2D<float>`              |                  TexGatherCoC2                 |                            [skyrim-community-shaders/build/ALL/aio/Shaders/PostProcessing/DoF/dof.cs.hlsl:145](https://github.com/doodlum/skyrim-community-shaders/blob/dev/skyrim-community-shaders/build/ALL/aio/Shaders/PostProcessing/DoF/dof.cs.hlsl#L145)                            | P+V+VR|                                                                                |
-|   t17  |       |              `Texture2D<float4>`             |                  DepthTexture                  |                                   [skyrim-community-shaders/build/ALL/aio/Shaders/Common/SharedData.hlsli:504](https://github.com/doodlum/skyrim-community-shaders/blob/dev/skyrim-community-shaders/build/ALL/aio/Shaders/Common/SharedData.hlsli#L504)                                   | P+V+VR|                                                                                |
+|   t17  |       |              `Texture2D<float4>`             |                  DepthTexture                  |                                   [skyrim-community-shaders/build/ALL/aio/Shaders/Common/SharedData.hlsli:506](https://github.com/doodlum/skyrim-community-shaders/blob/dev/skyrim-community-shaders/build/ALL/aio/Shaders/Common/SharedData.hlsli#L506)                                   | P+V+VR|                                                                                |
 |   t17  |       |              `Texture2D<float>`              |                 TexDepthSampler                |                                                  [skyrim-community-shaders/build/ALL/aio/Shaders/Sky.hlsl:220](https://github.com/doodlum/skyrim-community-shaders/blob/dev/skyrim-community-shaders/build/ALL/aio/Shaders/Sky.hlsl#L220)                                                  | P+V+VR|                                                                                |
 |   t17  |       |              `Texture2D<float>`              |                  TexGatherCoC3                 |                            [skyrim-community-shaders/build/ALL/aio/Shaders/PostProcessing/DoF/dof.cs.hlsl:146](https://github.com/doodlum/skyrim-community-shaders/blob/dev/skyrim-community-shaders/build/ALL/aio/Shaders/PostProcessing/DoF/dof.cs.hlsl#L146)                            | P+V+VR|                                                                                |
 |   t18  |       |              `Texture2D<float2>`             |                 SharedShadowMap                |                   [skyrim-community-shaders/build/ALL/aio/Shaders/VolumetricShadows/VolumetricShadows.hlsli:9](https://github.com/doodlum/skyrim-community-shaders/blob/dev/skyrim-community-shaders/build/ALL/aio/Shaders/VolumetricShadows/VolumetricShadows.hlsli#L9)                   | P+V+VR|                                                                                |
@@ -2019,12 +2019,12 @@ DEBUG INFORMATION (hidden):
 
 #### Summary:
 
-*   Total HLSL Fields: 12
+*   Total HLSL Fields: 13
 *   Status: Unmatched
 
 ### HLSL `ExtendedTranslucencySettings` (SharedData.hlsli)
 
-**HLSL File:** [skyrim-community-shaders/build/ALL/aio/Shaders/Common/SharedData.hlsli:222](https://github.com/doodlum/skyrim-community-shaders/blob/dev/skyrim-community-shaders/build/ALL/aio/Shaders/Common/SharedData.hlsli#L222)
+**HLSL File:** [skyrim-community-shaders/build/ALL/aio/Shaders/Common/SharedData.hlsli:224](https://github.com/doodlum/skyrim-community-shaders/blob/dev/skyrim-community-shaders/build/ALL/aio/Shaders/Common/SharedData.hlsli#L224)
 
 **No matching C++ struct found**
 
@@ -2035,7 +2035,7 @@ DEBUG INFORMATION (hidden):
 
 ### HLSL `LinearLightingSettings` (SharedData.hlsli)
 
-**HLSL File:** [skyrim-community-shaders/build/ALL/aio/Shaders/Common/SharedData.hlsli:230](https://github.com/doodlum/skyrim-community-shaders/blob/dev/skyrim-community-shaders/build/ALL/aio/Shaders/Common/SharedData.hlsli#L230)
+**HLSL File:** [skyrim-community-shaders/build/ALL/aio/Shaders/Common/SharedData.hlsli:232](https://github.com/doodlum/skyrim-community-shaders/blob/dev/skyrim-community-shaders/build/ALL/aio/Shaders/Common/SharedData.hlsli#L232)
 
 **No matching C++ struct found**
 
@@ -2046,7 +2046,7 @@ DEBUG INFORMATION (hidden):
 
 ### HLSL `ENBSettings` (SharedData.hlsli)
 
-**HLSL File:** [skyrim-community-shaders/build/ALL/aio/Shaders/Common/SharedData.hlsli:253](https://github.com/doodlum/skyrim-community-shaders/blob/dev/skyrim-community-shaders/build/ALL/aio/Shaders/Common/SharedData.hlsli#L253)
+**HLSL File:** [skyrim-community-shaders/build/ALL/aio/Shaders/Common/SharedData.hlsli:255](https://github.com/doodlum/skyrim-community-shaders/blob/dev/skyrim-community-shaders/build/ALL/aio/Shaders/Common/SharedData.hlsli#L255)
 
 **No matching C++ struct found**
 
@@ -2057,7 +2057,7 @@ DEBUG INFORMATION (hidden):
 
 ### HLSL `TerrainBlendingSettings` (SharedData.hlsli)
 
-**HLSL File:** [skyrim-community-shaders/build/ALL/aio/Shaders/Common/SharedData.hlsli:390](https://github.com/doodlum/skyrim-community-shaders/blob/dev/skyrim-community-shaders/build/ALL/aio/Shaders/Common/SharedData.hlsli#L390)
+**HLSL File:** [skyrim-community-shaders/build/ALL/aio/Shaders/Common/SharedData.hlsli:392](https://github.com/doodlum/skyrim-community-shaders/blob/dev/skyrim-community-shaders/build/ALL/aio/Shaders/Common/SharedData.hlsli#L392)
 
 **No matching C++ struct found**
 
@@ -2068,7 +2068,7 @@ DEBUG INFORMATION (hidden):
 
 ### HLSL `ExponentialHeightFogSettings` (SharedData.hlsli)
 
-**HLSL File:** [skyrim-community-shaders/build/ALL/aio/Shaders/Common/SharedData.hlsli:396](https://github.com/doodlum/skyrim-community-shaders/blob/dev/skyrim-community-shaders/build/ALL/aio/Shaders/Common/SharedData.hlsli#L396)
+**HLSL File:** [skyrim-community-shaders/build/ALL/aio/Shaders/Common/SharedData.hlsli:398](https://github.com/doodlum/skyrim-community-shaders/blob/dev/skyrim-community-shaders/build/ALL/aio/Shaders/Common/SharedData.hlsli#L398)
 
 **No matching C++ struct found**
 
@@ -2079,7 +2079,7 @@ DEBUG INFORMATION (hidden):
 
 ### HLSL `TruePBRSettings` (SharedData.hlsli)
 
-**HLSL File:** [skyrim-community-shaders/build/ALL/aio/Shaders/Common/SharedData.hlsli:446](https://github.com/doodlum/skyrim-community-shaders/blob/dev/skyrim-community-shaders/build/ALL/aio/Shaders/Common/SharedData.hlsli#L446)
+**HLSL File:** [skyrim-community-shaders/build/ALL/aio/Shaders/Common/SharedData.hlsli:448](https://github.com/doodlum/skyrim-community-shaders/blob/dev/skyrim-community-shaders/build/ALL/aio/Shaders/Common/SharedData.hlsli#L448)
 
 **No matching C++ struct found**
 
@@ -2090,7 +2090,7 @@ DEBUG INFORMATION (hidden):
 
 ### HLSL `SkinData` (SharedData.hlsli)
 
-**HLSL File:** [skyrim-community-shaders/build/ALL/aio/Shaders/Common/SharedData.hlsli:454](https://github.com/doodlum/skyrim-community-shaders/blob/dev/skyrim-community-shaders/build/ALL/aio/Shaders/Common/SharedData.hlsli#L454)
+**HLSL File:** [skyrim-community-shaders/build/ALL/aio/Shaders/Common/SharedData.hlsli:456](https://github.com/doodlum/skyrim-community-shaders/blob/dev/skyrim-community-shaders/build/ALL/aio/Shaders/Common/SharedData.hlsli#L456)
 
 **No matching C++ struct found**
 
@@ -2101,7 +2101,7 @@ DEBUG INFORMATION (hidden):
 
 ### HLSL `HorizonFixSettings` (SharedData.hlsli)
 
-**HLSL File:** [skyrim-community-shaders/build/ALL/aio/Shaders/Common/SharedData.hlsli:465](https://github.com/doodlum/skyrim-community-shaders/blob/dev/skyrim-community-shaders/build/ALL/aio/Shaders/Common/SharedData.hlsli#L465)
+**HLSL File:** [skyrim-community-shaders/build/ALL/aio/Shaders/Common/SharedData.hlsli:467](https://github.com/doodlum/skyrim-community-shaders/blob/dev/skyrim-community-shaders/build/ALL/aio/Shaders/Common/SharedData.hlsli#L467)
 
 **No matching C++ struct found**
 
@@ -2112,7 +2112,7 @@ DEBUG INFORMATION (hidden):
 
 ### HLSL `RainRefractionSettings` (SharedData.hlsli)
 
-**HLSL File:** [skyrim-community-shaders/build/ALL/aio/Shaders/Common/SharedData.hlsli:471](https://github.com/doodlum/skyrim-community-shaders/blob/dev/skyrim-community-shaders/build/ALL/aio/Shaders/Common/SharedData.hlsli#L471)
+**HLSL File:** [skyrim-community-shaders/build/ALL/aio/Shaders/Common/SharedData.hlsli:473](https://github.com/doodlum/skyrim-community-shaders/blob/dev/skyrim-community-shaders/build/ALL/aio/Shaders/Common/SharedData.hlsli#L473)
 
 **No matching C++ struct found**
 
