@@ -2,7 +2,7 @@
 DEBUG INFORMATION (hidden):
 -->
 
-# Buffer Table (generated on 2026-11-05 11:42:34)
+# Buffer Table (generated on 2026-11-06 10:06:17)
 
 |Register|Feature|                     Type                     |                      Name                      |                                                                                                                                            File                                                                                                                                            |Shaders|                                 Struct Analysis                                |
 |--------|-------|----------------------------------------------|------------------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-------|--------------------------------------------------------------------------------|
@@ -3320,7 +3320,7 @@ DEBUG INFORMATION (hidden):
 
 ## HLSL `StochasticOffsets` (TerrainVariation.hlsli)
 
-**HLSL File:** [skyrim-community-shaders/build/ALL/aio/Shaders/TerrainVariation/TerrainVariation.hlsli:26](https://github.com/doodlum/skyrim-community-shaders/blob/dev/skyrim-community-shaders/build/ALL/aio/Shaders/TerrainVariation/TerrainVariation.hlsli#L26)
+**HLSL File:** [skyrim-community-shaders/build/ALL/aio/Shaders/TerrainVariation/TerrainVariation.hlsli:27](https://github.com/doodlum/skyrim-community-shaders/blob/dev/skyrim-community-shaders/build/ALL/aio/Shaders/TerrainVariation/TerrainVariation.hlsli#L27)
 
 **No matching C++ struct found**
 
@@ -3554,7 +3554,7 @@ DEBUG INFORMATION (hidden):
 
 ## HLSL `StochasticCorner` (TerrainVariation.hlsli)
 
-**HLSL File:** [skyrim-community-shaders/build/ALL/aio/Shaders/TerrainVariation/TerrainVariation.hlsli:34](https://github.com/doodlum/skyrim-community-shaders/blob/dev/skyrim-community-shaders/build/ALL/aio/Shaders/TerrainVariation/TerrainVariation.hlsli#L34)
+**HLSL File:** [skyrim-community-shaders/build/ALL/aio/Shaders/TerrainVariation/TerrainVariation.hlsli:35](https://github.com/doodlum/skyrim-community-shaders/blob/dev/skyrim-community-shaders/build/ALL/aio/Shaders/TerrainVariation/TerrainVariation.hlsli#L35)
 
 **No matching C++ struct found**
 
