@@ -2,7 +2,7 @@
 DEBUG INFORMATION (hidden):
 -->
 
-# Buffer Table (generated on 2026-11-07 14:07:04)
+# Buffer Table (generated on 2026-11-09 12:24:10)
 
 |Register|Feature|                     Type                     |                      Name                      |                                                                                                                                            File                                                                                                                                            |Shaders|                                 Struct Analysis                                |
 |--------|-------|----------------------------------------------|------------------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-------|--------------------------------------------------------------------------------|
@@ -3135,7 +3135,7 @@ DEBUG INFORMATION (hidden):
 
 ## HLSL `ThinSurface` (PBR.hlsli)
 
-**HLSL File:** [skyrim-community-shaders/build/ALL/aio/Shaders/Common/PBR.hlsli:152](https://github.com/doodlum/skyrim-community-shaders/blob/dev/skyrim-community-shaders/build/ALL/aio/Shaders/Common/PBR.hlsli#L152)
+**HLSL File:** [skyrim-community-shaders/build/ALL/aio/Shaders/Common/PBR.hlsli:153](https://github.com/doodlum/skyrim-community-shaders/blob/dev/skyrim-community-shaders/build/ALL/aio/Shaders/Common/PBR.hlsli#L153)
 
 **No matching C++ struct found**
 
