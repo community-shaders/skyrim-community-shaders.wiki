@@ -2,7 +2,7 @@
 DEBUG INFORMATION (hidden):
 -->
 
-# Buffer Table (generated on 2026-11-19 11:25:53)
+# Buffer Table (generated on 2026-11-19 11:39:26)
 
 |Register|Feature|                     Type                     |                      Name                      |                                                                                                                                               File                                                                                                                                               |Shaders|                                 Struct Analysis                                |
 |--------|-------|----------------------------------------------|------------------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-------|--------------------------------------------------------------------------------|
@@ -59,7 +59,7 @@ DEBUG INFORMATION (hidden):
 |   b1   |       |                   `cbuffer`                  |                 AutoExposureCB                 |              [skyrim-community-shaders/build/ALL/aio/Shaders/PostProcessing/HistogramAutoExposure/common.hlsli:1](https://github.com/doodlum/skyrim-community-shaders/blob/dev/skyrim-community-shaders/build/ALL/aio/Shaders/PostProcessing/HistogramAutoExposure/common.hlsli#L1)              | P+V+VR|                  [Unmatched](#hlsl-autoexposurecb-commonhlsli)                 |
 |   b1   |       |                   `cbuffer`                  |                     BloomCB                    |                         [skyrim-community-shaders/build/ALL/aio/Shaders/PostProcessing/CODBloom/bloom.cs.hlsl:12](https://github.com/doodlum/skyrim-community-shaders/blob/dev/skyrim-community-shaders/build/ALL/aio/Shaders/PostProcessing/CODBloom/bloom.cs.hlsl#L12)                         | P+V+VR|                     [Unmatched](#hlsl-bloomcb-bloomcshlsl)                     |
 |   b1   |       |                   `cbuffer`                  |                     BloomCB                    |                         [skyrim-community-shaders/build/ALL/aio/Shaders/PostProcessing/CODBloom/bloom.ps.hlsl:19](https://github.com/doodlum/skyrim-community-shaders/blob/dev/skyrim-community-shaders/build/ALL/aio/Shaders/PostProcessing/CODBloom/bloom.ps.hlsl#L19)                         | P+V+VR|                     [Unmatched](#hlsl-bloomcb-bloompshlsl)                     |
-|   b1   |       |                   `cbuffer`                  |                    BorderCB                    |                           [skyrim-community-shaders/build/ALL/aio/Shaders/PostProcessing/Border/border.cs.hlsl:7](https://github.com/doodlum/skyrim-community-shaders/blob/dev/skyrim-community-shaders/build/ALL/aio/Shaders/PostProcessing/Border/border.cs.hlsl#L7)                           | P+V+VR|                    [Unmatched](#hlsl-bordercb-bordercshlsl)                    |
+|   b1   |       |                   `cbuffer`                  |                    BorderCB                    |                           [skyrim-community-shaders/build/ALL/aio/Shaders/PostProcessing/Border/border.cs.hlsl:6](https://github.com/doodlum/skyrim-community-shaders/blob/dev/skyrim-community-shaders/build/ALL/aio/Shaders/PostProcessing/Border/border.cs.hlsl#L6)                           | P+V+VR|                    [Unmatched](#hlsl-bordercb-bordercshlsl)                    |
 |   b1   |       |                   `cbuffer`                  |                    BorderCB                    |                  [skyrim-community-shaders/build/ALL/aio/Shaders/PostProcessing/Border/border\_clear\_mv.cs.hlsl:5](https://github.com/doodlum/skyrim-community-shaders/blob/dev/skyrim-community-shaders/build/ALL/aio/Shaders/PostProcessing/Border/border_clear_mv.cs.hlsl#L5)                  | P+V+VR|                [Unmatched](#hlsl-bordercb-border_clear_mvcshlsl)               |
 |   b1   |       |                   `cbuffer`                  |                       CB                       |                            [skyrim-community-shaders/build/ALL/aio/Shaders/PhysicalSky/CirrusGenerate.cs.hlsl:13](https://github.com/doodlum/skyrim-community-shaders/blob/dev/skyrim-community-shaders/build/ALL/aio/Shaders/PhysicalSky/CirrusGenerate.cs.hlsl#L13)                            | P+V+VR|                                                                                |
 |   b1   |       |                   `cbuffer`                  |                       CB                       |                               [skyrim-community-shaders/build/ALL/aio/Shaders/PhysicalSky/NdfGenerate.cs.hlsl:16](https://github.com/doodlum/skyrim-community-shaders/blob/dev/skyrim-community-shaders/build/ALL/aio/Shaders/PhysicalSky/NdfGenerate.cs.hlsl#L16)                               | P+V+VR|                                                                                |
@@ -133,7 +133,7 @@ DEBUG INFORMATION (hidden):
 |   b2   |       |                   `cbuffer`                  |                   PerGeometry                  |                                           [skyrim-community-shaders/build/ALL/aio/Shaders/ISDoubleVision.hlsl:18](https://github.com/doodlum/skyrim-community-shaders/blob/dev/skyrim-community-shaders/build/ALL/aio/Shaders/ISDoubleVision.hlsl#L18)                                           | P+V+VR|                [Unmatched](#hlsl-pergeometry-isdoublevisionhlsl)               |
 |   b2   |       |                   `cbuffer`                  |                   PerGeometry                  |                                             [skyrim-community-shaders/build/ALL/aio/Shaders/ISDownsample.hlsl:21](https://github.com/doodlum/skyrim-community-shaders/blob/dev/skyrim-community-shaders/build/ALL/aio/Shaders/ISDownsample.hlsl#L21)                                             | P+V+VR|                 [Unmatched](#hlsl-pergeometry-isdownsamplehlsl)                |
 |   b2   |       |                   `cbuffer`                  |                   PerGeometry                  |                                                    [skyrim-community-shaders/build/ALL/aio/Shaders/ISExp.hlsl:15](https://github.com/doodlum/skyrim-community-shaders/blob/dev/skyrim-community-shaders/build/ALL/aio/Shaders/ISExp.hlsl#L15)                                                    | P+V+VR|                    [Unmatched](#hlsl-pergeometry-isexphlsl)                    |
-|   b2   |       |                   `cbuffer`                  |                   PerGeometry                  |                                                    [skyrim-community-shaders/build/ALL/aio/Shaders/ISHDR.hlsl:32](https://github.com/doodlum/skyrim-community-shaders/blob/dev/skyrim-community-shaders/build/ALL/aio/Shaders/ISHDR.hlsl#L32)                                                    | P+V+VR|                    [Unmatched](#hlsl-pergeometry-ishdrhlsl)                    |
+|   b2   |       |                   `cbuffer`                  |                   PerGeometry                  |                                                    [skyrim-community-shaders/build/ALL/aio/Shaders/ISHDR.hlsl:33](https://github.com/doodlum/skyrim-community-shaders/blob/dev/skyrim-community-shaders/build/ALL/aio/Shaders/ISHDR.hlsl#L33)                                                    | P+V+VR|                    [Unmatched](#hlsl-pergeometry-ishdrhlsl)                    |
 |   b2   |       |                   `cbuffer`                  |                   PerGeometry                  |                                            [skyrim-community-shaders/build/ALL/aio/Shaders/ISIBLensFlare.hlsl:20](https://github.com/doodlum/skyrim-community-shaders/blob/dev/skyrim-community-shaders/build/ALL/aio/Shaders/ISIBLensFlare.hlsl#L20)                                            | P+V+VR|                [Unmatched](#hlsl-pergeometry-isiblensflarehlsl)                |
 |   b2   |       |                   `cbuffer`                  |                   PerGeometry                  |                                      [skyrim-community-shaders/build/ALL/aio/Shaders/ISLightingComposite.hlsl:29](https://github.com/doodlum/skyrim-community-shaders/blob/dev/skyrim-community-shaders/build/ALL/aio/Shaders/ISLightingComposite.hlsl#L29)                                      | P+V+VR|             [Unmatched](#hlsl-pergeometry-islightingcompositehlsl)             |
 |   b2   |       |                   `cbuffer`                  |                   PerGeometry                  |                                               [skyrim-community-shaders/build/ALL/aio/Shaders/ISLocalMap.hlsl:16](https://github.com/doodlum/skyrim-community-shaders/blob/dev/skyrim-community-shaders/build/ALL/aio/Shaders/ISLocalMap.hlsl#L16)                                               | P+V+VR|                  [Unmatched](#hlsl-pergeometry-islocalmaphlsl)                 |
@@ -170,8 +170,8 @@ DEBUG INFORMATION (hidden):
 |   b5   |       |                   `cbuffer`                  |                  GhostChannel                  |                    [skyrim-community-shaders/build/ALL/aio/Shaders/PostProcessing/PhysicalLensFlare/beam.hlsl:17](https://github.com/doodlum/skyrim-community-shaders/blob/dev/skyrim-community-shaders/build/ALL/aio/Shaders/PostProcessing/PhysicalLensFlare/beam.hlsl#L17)                    | P+V+VR|                    [Unmatched](#hlsl-ghostchannel-beamhlsl)                    |
 |   b5   |       |                   `cbuffer`                  |                  GhostChannel                  |                    [skyrim-community-shaders/build/ALL/aio/Shaders/PostProcessing/PhysicalLensFlare/ghost.hlsl:8](https://github.com/doodlum/skyrim-community-shaders/blob/dev/skyrim-community-shaders/build/ALL/aio/Shaders/PostProcessing/PhysicalLensFlare/ghost.hlsl#L8)                    | P+V+VR|                    [Unmatched](#hlsl-ghostchannel-ghosthlsl)                   |
 |   b5   |       |                   `cbuffer`                  |             GrassCollisionPerFrame             |                            [skyrim-community-shaders/build/ALL/aio/Shaders/GrassCollision/GrassCollision.hlsli:5](https://github.com/doodlum/skyrim-community-shaders/blob/dev/skyrim-community-shaders/build/ALL/aio/Shaders/GrassCollision/GrassCollision.hlsli#L5)                            | P+V+VR|          [Unmatched](#hlsl-grasscollisionperframe-grasscollisionhlsli)         |
-|   b5   |       |                   `cbuffer`                  |                   SharedData                   |                                       [skyrim-community-shaders/build/ALL/aio/Shaders/Common/SharedData.hlsli:13](https://github.com/doodlum/skyrim-community-shaders/blob/dev/skyrim-community-shaders/build/ALL/aio/Shaders/Common/SharedData.hlsli#L13)                                       | P+V+VR|                  [Unmatched](#hlsl-shareddata-shareddatahlsli)                 |
-|   b6   |       |                   `cbuffer`                  |                   FeatureData                  |                                      [skyrim-community-shaders/build/ALL/aio/Shaders/Common/SharedData.hlsli:641](https://github.com/doodlum/skyrim-community-shaders/blob/dev/skyrim-community-shaders/build/ALL/aio/Shaders/Common/SharedData.hlsli#L641)                                      | P+V+VR|                                                                                |
+|   b5   |       |                   `cbuffer`                  |                   SharedData                   |                                       [skyrim-community-shaders/build/ALL/aio/Shaders/Common/SharedData.hlsli:14](https://github.com/doodlum/skyrim-community-shaders/blob/dev/skyrim-community-shaders/build/ALL/aio/Shaders/Common/SharedData.hlsli#L14)                                       | P+V+VR|                  [Unmatched](#hlsl-shareddata-shareddatahlsli)                 |
+|   b6   |       |                   `cbuffer`                  |                   FeatureData                  |                                      [skyrim-community-shaders/build/ALL/aio/Shaders/Common/SharedData.hlsli:642](https://github.com/doodlum/skyrim-community-shaders/blob/dev/skyrim-community-shaders/build/ALL/aio/Shaders/Common/SharedData.hlsli#L642)                                      | P+V+VR|                                                                                |
 |   b7   |       |                   `cbuffer`                  |                 SkinPerGeometry                |                                               [skyrim-community-shaders/build/ALL/aio/Shaders/Skin/Skin.hlsli:22](https://github.com/doodlum/skyrim-community-shaders/blob/dev/skyrim-community-shaders/build/ALL/aio/Shaders/Skin/Skin.hlsli#L22)                                               | P+V+VR|                  [Unmatched](#hlsl-skinpergeometry-skinhlsli)                  |
 |   b7   |       |                   `cbuffer`                  |                       cb7                      |                                                [skyrim-community-shaders/build/ALL/aio/Shaders/RunGrass.hlsl:121](https://github.com/doodlum/skyrim-community-shaders/blob/dev/skyrim-community-shaders/build/ALL/aio/Shaders/RunGrass.hlsl#L121)                                                | P+V+VR|                       [Unmatched](#hlsl-cb7-rungrasshlsl)                      |
 |   b8   |       |                   `cbuffer`                  |                       cb8                      |                                                [skyrim-community-shaders/build/ALL/aio/Shaders/RunGrass.hlsl:126](https://github.com/doodlum/skyrim-community-shaders/blob/dev/skyrim-community-shaders/build/ALL/aio/Shaders/RunGrass.hlsl#L126)                                                | P+V+VR|                       [Unmatched](#hlsl-cb8-rungrasshlsl)                      |
@@ -200,7 +200,7 @@ DEBUG INFORMATION (hidden):
 |   s0   |       |                `SamplerState`                |                  ImageSampler                  |                                                   [skyrim-community-shaders/build/ALL/aio/Shaders/ISBlur.hlsl:13](https://github.com/doodlum/skyrim-community-shaders/blob/dev/skyrim-community-shaders/build/ALL/aio/Shaders/ISBlur.hlsl#L13)                                                   | P+V+VR|                                                                                |
 |   s0   |       |                `SamplerState`                |                  ImageSampler                  |                                                   [skyrim-community-shaders/build/ALL/aio/Shaders/ISCopy.hlsl:16](https://github.com/doodlum/skyrim-community-shaders/blob/dev/skyrim-community-shaders/build/ALL/aio/Shaders/ISCopy.hlsl#L16)                                                   | P+V+VR|                                                                                |
 |   s0   |       |                `SamplerState`                |                  ImageSampler                  |                                           [skyrim-community-shaders/build/ALL/aio/Shaders/ISDepthOfField.hlsl:13](https://github.com/doodlum/skyrim-community-shaders/blob/dev/skyrim-community-shaders/build/ALL/aio/Shaders/ISDepthOfField.hlsl#L13)                                           | P+V+VR|                                                                                |
-|   s0   |       |                `SamplerState`                |                  ImageSampler                  |                                                    [skyrim-community-shaders/build/ALL/aio/Shaders/ISHDR.hlsl:16](https://github.com/doodlum/skyrim-community-shaders/blob/dev/skyrim-community-shaders/build/ALL/aio/Shaders/ISHDR.hlsl#L16)                                                    | P+V+VR|                                                                                |
+|   s0   |       |                `SamplerState`                |                  ImageSampler                  |                                                    [skyrim-community-shaders/build/ALL/aio/Shaders/ISHDR.hlsl:17](https://github.com/doodlum/skyrim-community-shaders/blob/dev/skyrim-community-shaders/build/ALL/aio/Shaders/ISHDR.hlsl#L17)                                                    | P+V+VR|                                                                                |
 |   s0   |       |                `SamplerState`                |                  ImageSampler                  |                                               [skyrim-community-shaders/build/ALL/aio/Shaders/ISLocalMap.hlsl:12](https://github.com/doodlum/skyrim-community-shaders/blob/dev/skyrim-community-shaders/build/ALL/aio/Shaders/ISLocalMap.hlsl#L12)                                               | P+V+VR|                                                                                |
 |   s0   |       |                `SamplerState`                |                  ImageSampler                  |                                             [skyrim-community-shaders/build/ALL/aio/Shaders/ISRadialBlur.hlsl:12](https://github.com/doodlum/skyrim-community-shaders/blob/dev/skyrim-community-shaders/build/ALL/aio/Shaders/ISRadialBlur.hlsl#L12)                                             | P+V+VR|                                                                                |
 |   s0   |       |                `SamplerState`                |                  ImageSampler                  |                                               [skyrim-community-shaders/build/ALL/aio/Shaders/ISWorldMap.hlsl:12](https://github.com/doodlum/skyrim-community-shaders/blob/dev/skyrim-community-shaders/build/ALL/aio/Shaders/ISWorldMap.hlsl#L12)                                               | P+V+VR|                                                                                |
@@ -279,9 +279,9 @@ DEBUG INFORMATION (hidden):
 |   s0   |       |                `SamplerState`                |                  sourceSampler                 |                                           [skyrim-community-shaders/build/ALL/aio/Shaders/ISSILComposite.hlsl:12](https://github.com/doodlum/skyrim-community-shaders/blob/dev/skyrim-community-shaders/build/ALL/aio/Shaders/ISSILComposite.hlsl#L12)                                           | P+V+VR|                                                                                |
 |   s0   |       |                `SamplerState`                |                  sourceSampler                 |                              [skyrim-community-shaders/build/ALL/aio/Shaders/ISUpsampleDynamicResolution.hlsl:11](https://github.com/doodlum/skyrim-community-shaders/blob/dev/skyrim-community-shaders/build/ALL/aio/Shaders/ISUpsampleDynamicResolution.hlsl#L11)                              | P+V+VR|                                                                                |
 |   s0   |       |                `SamplerState`                |                  sourceSampler                 |                                             [skyrim-community-shaders/build/ALL/aio/Shaders/ISWaterBlend.hlsl:15](https://github.com/doodlum/skyrim-community-shaders/blob/dev/skyrim-community-shaders/build/ALL/aio/Shaders/ISWaterBlend.hlsl#L15)                                             | P+V+VR|                                                                                |
-|   s1   |       |                `SamplerState`                |                  AdaptSampler                  |                                                    [skyrim-community-shaders/build/ALL/aio/Shaders/ISHDR.hlsl:18](https://github.com/doodlum/skyrim-community-shaders/blob/dev/skyrim-community-shaders/build/ALL/aio/Shaders/ISHDR.hlsl#L18)                                                    | P+V+VR|                                                                                |
+|   s1   |       |                `SamplerState`                |                  AdaptSampler                  |                                                    [skyrim-community-shaders/build/ALL/aio/Shaders/ISHDR.hlsl:19](https://github.com/doodlum/skyrim-community-shaders/blob/dev/skyrim-community-shaders/build/ALL/aio/Shaders/ISHDR.hlsl#L19)                                                    | P+V+VR|                                                                                |
 |   s1   |       |                `SamplerState`                |                  AvgLumSampler                 |                                                   [skyrim-community-shaders/build/ALL/aio/Shaders/ISBlur.hlsl:14](https://github.com/doodlum/skyrim-community-shaders/blob/dev/skyrim-community-shaders/build/ALL/aio/Shaders/ISBlur.hlsl#L14)                                                   | P+V+VR|                                                                                |
-|   s1   |       |                `SamplerState`                |                  BlendSampler                  |                                                    [skyrim-community-shaders/build/ALL/aio/Shaders/ISHDR.hlsl:20](https://github.com/doodlum/skyrim-community-shaders/blob/dev/skyrim-community-shaders/build/ALL/aio/Shaders/ISHDR.hlsl#L20)                                                    | P+V+VR|                                                                                |
+|   s1   |       |                `SamplerState`                |                  BlendSampler                  |                                                    [skyrim-community-shaders/build/ALL/aio/Shaders/ISHDR.hlsl:21](https://github.com/doodlum/skyrim-community-shaders/blob/dev/skyrim-community-shaders/build/ALL/aio/Shaders/ISHDR.hlsl#L21)                                                    | P+V+VR|                                                                                |
 |   s1   |       |                `SamplerState`                |                  BloomSampler                  |                   [skyrim-community-shaders/build/ALL/aio/Shaders/PostProcessing/Composite/composite.ps.hlsl:197](https://github.com/doodlum/skyrim-community-shaders/blob/dev/skyrim-community-shaders/build/ALL/aio/Shaders/PostProcessing/Composite/composite.ps.hlsl#L197)                   | P+V+VR|                                                                                |
 |   s1   |       |                `SamplerState`                |                 BlurredSampler                 |                                           [skyrim-community-shaders/build/ALL/aio/Shaders/ISDepthOfField.hlsl:14](https://github.com/doodlum/skyrim-community-shaders/blob/dev/skyrim-community-shaders/build/ALL/aio/Shaders/ISDepthOfField.hlsl#L14)                                           | P+V+VR|                                                                                |
 |   s1   |       |                `SamplerState`                |                  BorderSampler                 |                    [skyrim-community-shaders/build/ALL/aio/Shaders/PostProcessing/LensFlare/lensflare.cs.hlsl:10](https://github.com/doodlum/skyrim-community-shaders/blob/dev/skyrim-community-shaders/build/ALL/aio/Shaders/PostProcessing/LensFlare/lensflare.cs.hlsl#L10)                    | P+V+VR|                                                                                |
@@ -343,7 +343,7 @@ DEBUG INFORMATION (hidden):
 |   s15  |       |                `SamplerState`                |            SampLandLodBlend2Sampler            |                                                [skyrim-community-shaders/build/ALL/aio/Shaders/Lighting.hlsl:427](https://github.com/doodlum/skyrim-community-shaders/blob/dev/skyrim-community-shaders/build/ALL/aio/Shaders/Lighting.hlsl#L427)                                                | P+V+VR|                                                                                |
 |   s15  |       |                `SamplerState`                |             SampLandLodNoiseSampler            |                                                [skyrim-community-shaders/build/ALL/aio/Shaders/Lighting.hlsl:429](https://github.com/doodlum/skyrim-community-shaders/blob/dev/skyrim-community-shaders/build/ALL/aio/Shaders/Lighting.hlsl#L429)                                                | P+V+VR|                                                                                |
 |   s15  |       |                `SamplerState`                |                TintMask15Sampler               |                                             [skyrim-community-shaders/build/ALL/aio/Shaders/ISAlphaBlend.hlsl:26](https://github.com/doodlum/skyrim-community-shaders/blob/dev/skyrim-community-shaders/build/ALL/aio/Shaders/ISAlphaBlend.hlsl#L26)                                             | P+V+VR|                                                                                |
-|   s2   |       |                `SamplerState`                |                   AvgSampler                   |                                                    [skyrim-community-shaders/build/ALL/aio/Shaders/ISHDR.hlsl:22](https://github.com/doodlum/skyrim-community-shaders/blob/dev/skyrim-community-shaders/build/ALL/aio/Shaders/ISHDR.hlsl#L22)                                                    | P+V+VR|                                                                                |
+|   s2   |       |                `SamplerState`                |                   AvgSampler                   |                                                    [skyrim-community-shaders/build/ALL/aio/Shaders/ISHDR.hlsl:23](https://github.com/doodlum/skyrim-community-shaders/blob/dev/skyrim-community-shaders/build/ALL/aio/Shaders/ISHDR.hlsl#L23)                                                    | P+V+VR|                                                                                |
 |   s2   |       |                `SamplerState`                |                  DepthSampler                  |                                           [skyrim-community-shaders/build/ALL/aio/Shaders/ISDepthOfField.hlsl:15](https://github.com/doodlum/skyrim-community-shaders/blob/dev/skyrim-community-shaders/build/ALL/aio/Shaders/ISDepthOfField.hlsl#L15)                                           | P+V+VR|                                                                                |
 |   s2   |       |                `SamplerState`                |                  DepthSampler                  |                                  [skyrim-community-shaders/build/ALL/aio/Shaders/ISReflectionsRayTracing.hlsl:17](https://github.com/doodlum/skyrim-community-shaders/blob/dev/skyrim-community-shaders/build/ALL/aio/Shaders/ISReflectionsRayTracing.hlsl#L17)                                  | P+V+VR|                                                                                |
 |   s2   |       |                `SamplerState`                |               DisplacementSampler              |                                                   [skyrim-community-shaders/build/ALL/aio/Shaders/Water.hlsl:340](https://github.com/doodlum/skyrim-community-shaders/blob/dev/skyrim-community-shaders/build/ALL/aio/Shaders/Water.hlsl#L340)                                                   | P+V+VR|                                                                                |
@@ -460,7 +460,7 @@ DEBUG INFORMATION (hidden):
 |   t0   |       |              `Texture2D<float4>`             |                    ImageTex                    |                                                   [skyrim-community-shaders/build/ALL/aio/Shaders/ISBlur.hlsl:16](https://github.com/doodlum/skyrim-community-shaders/blob/dev/skyrim-community-shaders/build/ALL/aio/Shaders/ISBlur.hlsl#L16)                                                   | P+V+VR|                                                                                |
 |   t0   |       |              `Texture2D<float4>`             |                    ImageTex                    |                                                   [skyrim-community-shaders/build/ALL/aio/Shaders/ISCopy.hlsl:18](https://github.com/doodlum/skyrim-community-shaders/blob/dev/skyrim-community-shaders/build/ALL/aio/Shaders/ISCopy.hlsl#L18)                                                   | P+V+VR|                                                                                |
 |   t0   |       |              `Texture2D<float4>`             |                    ImageTex                    |                                           [skyrim-community-shaders/build/ALL/aio/Shaders/ISDepthOfField.hlsl:19](https://github.com/doodlum/skyrim-community-shaders/blob/dev/skyrim-community-shaders/build/ALL/aio/Shaders/ISDepthOfField.hlsl#L19)                                           | P+V+VR|                                                                                |
-|   t0   |       |              `Texture2D<float4>`             |                    ImageTex                    |                                                    [skyrim-community-shaders/build/ALL/aio/Shaders/ISHDR.hlsl:24](https://github.com/doodlum/skyrim-community-shaders/blob/dev/skyrim-community-shaders/build/ALL/aio/Shaders/ISHDR.hlsl#L24)                                                    | P+V+VR|                                                                                |
+|   t0   |       |              `Texture2D<float4>`             |                    ImageTex                    |                                                    [skyrim-community-shaders/build/ALL/aio/Shaders/ISHDR.hlsl:25](https://github.com/doodlum/skyrim-community-shaders/blob/dev/skyrim-community-shaders/build/ALL/aio/Shaders/ISHDR.hlsl#L25)                                                    | P+V+VR|                                                                                |
 |   t0   |       |              `Texture2D<float4>`             |                    ImageTex                    |                                               [skyrim-community-shaders/build/ALL/aio/Shaders/ISLocalMap.hlsl:14](https://github.com/doodlum/skyrim-community-shaders/blob/dev/skyrim-community-shaders/build/ALL/aio/Shaders/ISLocalMap.hlsl#L14)                                               | P+V+VR|                                                                                |
 |   t0   |       |              `Texture2D<float4>`             |                    ImageTex                    |                                             [skyrim-community-shaders/build/ALL/aio/Shaders/ISRadialBlur.hlsl:14](https://github.com/doodlum/skyrim-community-shaders/blob/dev/skyrim-community-shaders/build/ALL/aio/Shaders/ISRadialBlur.hlsl#L14)                                             | P+V+VR|                                                                                |
 |   t0   |       |              `Texture2D<float4>`             |                    ImageTex                    |                                               [skyrim-community-shaders/build/ALL/aio/Shaders/ISWorldMap.hlsl:15](https://github.com/doodlum/skyrim-community-shaders/blob/dev/skyrim-community-shaders/build/ALL/aio/Shaders/ISWorldMap.hlsl#L15)                                               | P+V+VR|                                                                                |
@@ -570,10 +570,10 @@ DEBUG INFORMATION (hidden):
 |   t0   |       |              `Texture2D<float3>`             |                   srcRadiance                  |                       [skyrim-community-shaders/build/ALL/aio/Shaders/ScreenSpaceGI/prefilterRadiance.cs.hlsl:18](https://github.com/doodlum/skyrim-community-shaders/blob/dev/skyrim-community-shaders/build/ALL/aio/Shaders/ScreenSpaceGI/prefilterRadiance.cs.hlsl#L18)                       | P+V+VR|                                                                                |
 |   t0   |       |              `Texture2D<float>`              |                 srcWorkingDepth                |                                      [skyrim-community-shaders/build/ALL/aio/Shaders/ScreenSpaceGI/gi.cs.hlsl:36](https://github.com/doodlum/skyrim-community-shaders/blob/dev/skyrim-community-shaders/build/ALL/aio/Shaders/ScreenSpaceGI/gi.cs.hlsl#L36)                                      | P+V+VR|                                                                                |
 |   t0   |       |              `Texture2D<float4>`             |                     texSrc                     |                                    [skyrim-community-shaders/build/ALL/aio/Shaders/PostProcessing/copy.ps.hlsl:4](https://github.com/doodlum/skyrim-community-shaders/blob/dev/skyrim-community-shaders/build/ALL/aio/Shaders/PostProcessing/copy.ps.hlsl#L4)                                    | P+V+VR|                                                                                |
-|   t1   |       |              `Texture2D<float4>`             |                    AdaptTex                    |                                                    [skyrim-community-shaders/build/ALL/aio/Shaders/ISHDR.hlsl:26](https://github.com/doodlum/skyrim-community-shaders/blob/dev/skyrim-community-shaders/build/ALL/aio/Shaders/ISHDR.hlsl#L26)                                                    | P+V+VR|                                                                                |
+|   t1   |       |              `Texture2D<float4>`             |                    AdaptTex                    |                                                    [skyrim-community-shaders/build/ALL/aio/Shaders/ISHDR.hlsl:27](https://github.com/doodlum/skyrim-community-shaders/blob/dev/skyrim-community-shaders/build/ALL/aio/Shaders/ISHDR.hlsl#L27)                                                    | P+V+VR|                                                                                |
 |   t1   |       |              `Texture2D<float4>`             |                    AvgLumTex                   |                                                   [skyrim-community-shaders/build/ALL/aio/Shaders/ISBlur.hlsl:17](https://github.com/doodlum/skyrim-community-shaders/blob/dev/skyrim-community-shaders/build/ALL/aio/Shaders/ISBlur.hlsl#L17)                                                   | P+V+VR|                                                                                |
 |   t1   |       |              `Texture2D<float2>`             |                   BackHeight                   |                                   [skyrim-community-shaders/build/ALL/aio/Shaders/PhysicalSky/StormNdf.cs.hlsl:6](https://github.com/doodlum/skyrim-community-shaders/blob/dev/skyrim-community-shaders/build/ALL/aio/Shaders/PhysicalSky/StormNdf.cs.hlsl#L6)                                   | P+V+VR|                                                                                |
-|   t1   |       |              `Texture2D<float4>`             |                    BlendTex                    |                                                    [skyrim-community-shaders/build/ALL/aio/Shaders/ISHDR.hlsl:28](https://github.com/doodlum/skyrim-community-shaders/blob/dev/skyrim-community-shaders/build/ALL/aio/Shaders/ISHDR.hlsl#L28)                                                    | P+V+VR|                                                                                |
+|   t1   |       |              `Texture2D<float4>`             |                    BlendTex                    |                                                    [skyrim-community-shaders/build/ALL/aio/Shaders/ISHDR.hlsl:29](https://github.com/doodlum/skyrim-community-shaders/blob/dev/skyrim-community-shaders/build/ALL/aio/Shaders/ISHDR.hlsl#L29)                                                    | P+V+VR|                                                                                |
 |   t1   |       |              `Texture2D<float2>`             |                   BlueViolet                   |          [skyrim-community-shaders/build/ALL/aio/Shaders/PostProcessing/PhysicalLensFlare/area.resolve.cs.hlsl:2](https://github.com/doodlum/skyrim-community-shaders/blob/dev/skyrim-community-shaders/build/ALL/aio/Shaders/PostProcessing/PhysicalLensFlare/area.resolve.cs.hlsl#L2)          | P+V+VR|                                                                                |
 |   t1   |       |              `Texture2D<float2>`             |                   BlueViolet                   |               [skyrim-community-shaders/build/ALL/aio/Shaders/PostProcessing/PhysicalLensFlare/resolve.cs.hlsl:3](https://github.com/doodlum/skyrim-community-shaders/blob/dev/skyrim-community-shaders/build/ALL/aio/Shaders/PostProcessing/PhysicalLensFlare/resolve.cs.hlsl#L3)               | P+V+VR|                                                                                |
 |   t1   |       |              `Texture2D<float4>`             |                   BlurredTex                   |                                           [skyrim-community-shaders/build/ALL/aio/Shaders/ISDepthOfField.hlsl:20](https://github.com/doodlum/skyrim-community-shaders/blob/dev/skyrim-community-shaders/build/ALL/aio/Shaders/ISDepthOfField.hlsl#L20)                                           | P+V+VR|                                                                                |
@@ -721,7 +721,7 @@ DEBUG INFORMATION (hidden):
 |   t15  |       |              `Texture2D<float4>`             |                  TintMask15Tex                 |                                             [skyrim-community-shaders/build/ALL/aio/Shaders/ISAlphaBlend.hlsl:43](https://github.com/doodlum/skyrim-community-shaders/blob/dev/skyrim-community-shaders/build/ALL/aio/Shaders/ISAlphaBlend.hlsl#L43)                                             | P+V+VR|                                                                                |
 |   t16  |       |              `Texture2D<float2>`             |              TexCloudHeightBounds              |                              [skyrim-community-shaders/build/ALL/aio/Shaders/PhysicalSky/Volumetrics.cs.hlsl:171](https://github.com/doodlum/skyrim-community-shaders/blob/dev/skyrim-community-shaders/build/ALL/aio/Shaders/PhysicalSky/Volumetrics.cs.hlsl#L171)                              | P+V+VR|                                                                                |
 |   t16  |       |              `Texture2D<float>`              |                  TexGatherCoC2                 |                               [skyrim-community-shaders/build/ALL/aio/Shaders/PostProcessing/DoF/dof.cs.hlsl:146](https://github.com/doodlum/skyrim-community-shaders/blob/dev/skyrim-community-shaders/build/ALL/aio/Shaders/PostProcessing/DoF/dof.cs.hlsl#L146)                               | P+V+VR|                                                                                |
-|   t17  |       |              `Texture2D<float4>`             |                  DepthTexture                  |                                      [skyrim-community-shaders/build/ALL/aio/Shaders/Common/SharedData.hlsli:670](https://github.com/doodlum/skyrim-community-shaders/blob/dev/skyrim-community-shaders/build/ALL/aio/Shaders/Common/SharedData.hlsli#L670)                                      | P+V+VR|                                                                                |
+|   t17  |       |              `Texture2D<float4>`             |                  DepthTexture                  |                                      [skyrim-community-shaders/build/ALL/aio/Shaders/Common/SharedData.hlsli:671](https://github.com/doodlum/skyrim-community-shaders/blob/dev/skyrim-community-shaders/build/ALL/aio/Shaders/Common/SharedData.hlsli#L671)                                      | P+V+VR|                                                                                |
 |   t17  |       |              `Texture2D<float>`              |                 TexDepthSampler                |                                                     [skyrim-community-shaders/build/ALL/aio/Shaders/Sky.hlsl:312](https://github.com/doodlum/skyrim-community-shaders/blob/dev/skyrim-community-shaders/build/ALL/aio/Shaders/Sky.hlsl#L312)                                                     | P+V+VR|                                                                                |
 |   t17  |       |              `Texture2D<float>`              |                  TexGatherCoC3                 |                               [skyrim-community-shaders/build/ALL/aio/Shaders/PostProcessing/DoF/dof.cs.hlsl:147](https://github.com/doodlum/skyrim-community-shaders/blob/dev/skyrim-community-shaders/build/ALL/aio/Shaders/PostProcessing/DoF/dof.cs.hlsl#L147)                               | P+V+VR|                                                                                |
 |   t17  |       |              `Texture2D<float>`              |                 TexVolHistoryTr                |                              [skyrim-community-shaders/build/ALL/aio/Shaders/PhysicalSky/Volumetrics.cs.hlsl:202](https://github.com/doodlum/skyrim-community-shaders/blob/dev/skyrim-community-shaders/build/ALL/aio/Shaders/PhysicalSky/Volumetrics.cs.hlsl#L202)                              | P+V+VR|                                                                                |
@@ -732,7 +732,7 @@ DEBUG INFORMATION (hidden):
 |   t19  |       |              `Texture3D<float4>`             |  ExponentialHeightFogIntegratedLightScattering |               [skyrim-community-shaders/build/ALL/aio/Shaders/ExponentialHeightFog/ExponentialHeightFog.hlsli:22](https://github.com/doodlum/skyrim-community-shaders/blob/dev/skyrim-community-shaders/build/ALL/aio/Shaders/ExponentialHeightFog/ExponentialHeightFog.hlsli#L22)               | P+V+VR|                                                                                |
 |   t19  |       |              `Texture2D<float4>`             |                TexVolHistoryAux                |                              [skyrim-community-shaders/build/ALL/aio/Shaders/PhysicalSky/Volumetrics.cs.hlsl:204](https://github.com/doodlum/skyrim-community-shaders/blob/dev/skyrim-community-shaders/build/ALL/aio/Shaders/PhysicalSky/Volumetrics.cs.hlsl#L204)                              | P+V+VR|                                                                                |
 |   t2   |       |              `Texture2D<float4>`             |                      Area0                     |          [skyrim-community-shaders/build/ALL/aio/Shaders/PostProcessing/PhysicalLensFlare/area.resolve.cs.hlsl:3](https://github.com/doodlum/skyrim-community-shaders/blob/dev/skyrim-community-shaders/build/ALL/aio/Shaders/PostProcessing/PhysicalLensFlare/area.resolve.cs.hlsl#L3)          | P+V+VR|                                                                                |
-|   t2   |       |              `Texture2D<float4>`             |                     AvgTex                     |                                                    [skyrim-community-shaders/build/ALL/aio/Shaders/ISHDR.hlsl:30](https://github.com/doodlum/skyrim-community-shaders/blob/dev/skyrim-community-shaders/build/ALL/aio/Shaders/ISHDR.hlsl#L30)                                                    | P+V+VR|                                                                                |
+|   t2   |       |              `Texture2D<float4>`             |                     AvgTex                     |                                                    [skyrim-community-shaders/build/ALL/aio/Shaders/ISHDR.hlsl:31](https://github.com/doodlum/skyrim-community-shaders/blob/dev/skyrim-community-shaders/build/ALL/aio/Shaders/ISHDR.hlsl#L31)                                                    | P+V+VR|                                                                                |
 |   t2   |       |              `Texture2D<float4>`             |                  BackModeling                  |                                   [skyrim-community-shaders/build/ALL/aio/Shaders/PhysicalSky/StormNdf.cs.hlsl:7](https://github.com/doodlum/skyrim-community-shaders/blob/dev/skyrim-community-shaders/build/ALL/aio/Shaders/PhysicalSky/StormNdf.cs.hlsl#L7)                                   | P+V+VR|                                                                                |
 |   t2   |       |          `StructuredBuffer<float4>`          |                   CoreWeights                  |   [skyrim-community-shaders/build/ALL/aio/Shaders/PostProcessing/PhysicalLensImaging/diffraction\_image.cs.hlsl:5](https://github.com/doodlum/skyrim-community-shaders/blob/dev/skyrim-community-shaders/build/ALL/aio/Shaders/PostProcessing/PhysicalLensImaging/diffraction_image.cs.hlsl#L5)   | P+V+VR|                                                                                |
 |   t2   |       |             `TextureCube<float4>`            |                 DefaultCubemap                 |                            [skyrim-community-shaders/build/ALL/aio/Shaders/DynamicCubemaps/InferCubemapCS.hlsl:8](https://github.com/doodlum/skyrim-community-shaders/blob/dev/skyrim-community-shaders/build/ALL/aio/Shaders/DynamicCubemaps/InferCubemapCS.hlsl#L8)                            | P+V+VR|                                                                                |
@@ -1129,7 +1129,6 @@ DEBUG INFORMATION (hidden):
 |   u1   |       |          `RWStructuredBuffer<uint>`          |                   GhostTiles                   |          [skyrim-community-shaders/build/ALL/aio/Shaders/PostProcessing/PhysicalLensFlare/area.resolve.cs.hlsl:7](https://github.com/doodlum/skyrim-community-shaders/blob/dev/skyrim-community-shaders/build/ALL/aio/Shaders/PostProcessing/PhysicalLensFlare/area.resolve.cs.hlsl#L7)          | P+V+VR|                                                                                |
 |   u1   |       |          `RWStructuredBuffer<uint>`          |                   GhostTiles                   |               [skyrim-community-shaders/build/ALL/aio/Shaders/PostProcessing/PhysicalLensFlare/resolve.cs.hlsl:5](https://github.com/doodlum/skyrim-community-shaders/blob/dev/skyrim-community-shaders/build/ALL/aio/Shaders/PostProcessing/PhysicalLensFlare/resolve.cs.hlsl#L5)               | P+V+VR|                                                                                |
 |   u1   |       |             `RWTexture3D<float4>`            |             IntegratedTransmittance            |                              [skyrim-community-shaders/build/ALL/aio/Shaders/ViewAtmosphere/Integrate.cs.hlsl:10](https://github.com/doodlum/skyrim-community-shaders/blob/dev/skyrim-community-shaders/build/ALL/aio/Shaders/ViewAtmosphere/Integrate.cs.hlsl#L10)                              | P+V+VR|                                                                                |
-|   u1   |       |             `RWTexture2D<float4>`            |                  MotionTexture                 |                           [skyrim-community-shaders/build/ALL/aio/Shaders/PostProcessing/Border/border.cs.hlsl:5](https://github.com/doodlum/skyrim-community-shaders/blob/dev/skyrim-community-shaders/build/ALL/aio/Shaders/PostProcessing/Border/border.cs.hlsl#L5)                           | P+V+VR|                                                                                |
 |   u1   |       |             `RWTexture2D<float4>`            |           NormalTAAMaskSpecularMaskRW          |                                      [skyrim-community-shaders/build/ALL/aio/Shaders/DeferredCompositeCS.hlsl:17](https://github.com/doodlum/skyrim-community-shaders/blob/dev/skyrim-community-shaders/build/ALL/aio/Shaders/DeferredCompositeCS.hlsl#L17)                                      | P+V+VR|                                                                                |
 |   u1   |       |         `RWStructuredBuffer<float4>`         |                     OutRays                    |                [skyrim-community-shaders/build/ALL/aio/Shaders/PostProcessing/PhysicalLensFlare/flare.cs.hlsl:17](https://github.com/doodlum/skyrim-community-shaders/blob/dev/skyrim-community-shaders/build/ALL/aio/Shaders/PostProcessing/PhysicalLensFlare/flare.cs.hlsl#L17)                | P+V+VR|                                                                                |
 |   u1   |       |             `RWTexture2D<float4>`            |                 OutputModeling                 |                               [skyrim-community-shaders/build/ALL/aio/Shaders/PhysicalSky/NdfGenerate.cs.hlsl:49](https://github.com/doodlum/skyrim-community-shaders/blob/dev/skyrim-community-shaders/build/ALL/aio/Shaders/PhysicalSky/NdfGenerate.cs.hlsl#L49)                               | P+V+VR|                                                                                |
@@ -1507,7 +1506,7 @@ DEBUG INFORMATION (hidden):
 
 ## HLSL `PerGeometry` (ISHDR.hlsl)
 
-**HLSL File:** [skyrim-community-shaders/build/ALL/aio/Shaders/ISHDR.hlsl:32](https://github.com/doodlum/skyrim-community-shaders/blob/dev/skyrim-community-shaders/build/ALL/aio/Shaders/ISHDR.hlsl#L32)
+**HLSL File:** [skyrim-community-shaders/build/ALL/aio/Shaders/ISHDR.hlsl:33](https://github.com/doodlum/skyrim-community-shaders/blob/dev/skyrim-community-shaders/build/ALL/aio/Shaders/ISHDR.hlsl#L33)
 
 **No matching C++ struct found**
 
@@ -2209,7 +2208,7 @@ DEBUG INFORMATION (hidden):
 
 ## HLSL `SharedData` (SharedData.hlsli)
 
-**HLSL File:** [skyrim-community-shaders/build/ALL/aio/Shaders/Common/SharedData.hlsli:13](https://github.com/doodlum/skyrim-community-shaders/blob/dev/skyrim-community-shaders/build/ALL/aio/Shaders/Common/SharedData.hlsli#L13)
+**HLSL File:** [skyrim-community-shaders/build/ALL/aio/Shaders/Common/SharedData.hlsli:14](https://github.com/doodlum/skyrim-community-shaders/blob/dev/skyrim-community-shaders/build/ALL/aio/Shaders/Common/SharedData.hlsli#L14)
 
 **No matching C++ struct found**
 
@@ -2222,7 +2221,7 @@ DEBUG INFORMATION (hidden):
 
 ### HLSL `GrassLightingSettings` (SharedData.hlsli)
 
-**HLSL File:** [skyrim-community-shaders/build/ALL/aio/Shaders/Common/SharedData.hlsli:48](https://github.com/doodlum/skyrim-community-shaders/blob/dev/skyrim-community-shaders/build/ALL/aio/Shaders/Common/SharedData.hlsli#L48)
+**HLSL File:** [skyrim-community-shaders/build/ALL/aio/Shaders/Common/SharedData.hlsli:49](https://github.com/doodlum/skyrim-community-shaders/blob/dev/skyrim-community-shaders/build/ALL/aio/Shaders/Common/SharedData.hlsli#L49)
 
 **No matching C++ struct found**
 
@@ -2233,7 +2232,7 @@ DEBUG INFORMATION (hidden):
 
 ### HLSL `CPMSettings` (SharedData.hlsli)
 
-**HLSL File:** [skyrim-community-shaders/build/ALL/aio/Shaders/Common/SharedData.hlsli:66](https://github.com/doodlum/skyrim-community-shaders/blob/dev/skyrim-community-shaders/build/ALL/aio/Shaders/Common/SharedData.hlsli#L66)
+**HLSL File:** [skyrim-community-shaders/build/ALL/aio/Shaders/Common/SharedData.hlsli:67](https://github.com/doodlum/skyrim-community-shaders/blob/dev/skyrim-community-shaders/build/ALL/aio/Shaders/Common/SharedData.hlsli#L67)
 
 **No matching C++ struct found**
 
@@ -2244,7 +2243,7 @@ DEBUG INFORMATION (hidden):
 
 ### HLSL `CubemapCreatorSettings` (SharedData.hlsli)
 
-**HLSL File:** [skyrim-community-shaders/build/ALL/aio/Shaders/Common/SharedData.hlsli:77](https://github.com/doodlum/skyrim-community-shaders/blob/dev/skyrim-community-shaders/build/ALL/aio/Shaders/Common/SharedData.hlsli#L77)
+**HLSL File:** [skyrim-community-shaders/build/ALL/aio/Shaders/Common/SharedData.hlsli:78](https://github.com/doodlum/skyrim-community-shaders/blob/dev/skyrim-community-shaders/build/ALL/aio/Shaders/Common/SharedData.hlsli#L78)
 
 **No matching C++ struct found**
 
@@ -2255,7 +2254,7 @@ DEBUG INFORMATION (hidden):
 
 ### HLSL `TerraOccSettings` (SharedData.hlsli)
 
-**HLSL File:** [skyrim-community-shaders/build/ALL/aio/Shaders/Common/SharedData.hlsli:85](https://github.com/doodlum/skyrim-community-shaders/blob/dev/skyrim-community-shaders/build/ALL/aio/Shaders/Common/SharedData.hlsli#L85)
+**HLSL File:** [skyrim-community-shaders/build/ALL/aio/Shaders/Common/SharedData.hlsli:86](https://github.com/doodlum/skyrim-community-shaders/blob/dev/skyrim-community-shaders/build/ALL/aio/Shaders/Common/SharedData.hlsli#L86)
 
 **No matching C++ struct found**
 
@@ -2266,7 +2265,7 @@ DEBUG INFORMATION (hidden):
 
 ### HLSL `LightLimitFixSettings` (SharedData.hlsli)
 
-**HLSL File:** [skyrim-community-shaders/build/ALL/aio/Shaders/Common/SharedData.hlsli:95](https://github.com/doodlum/skyrim-community-shaders/blob/dev/skyrim-community-shaders/build/ALL/aio/Shaders/Common/SharedData.hlsli#L95)
+**HLSL File:** [skyrim-community-shaders/build/ALL/aio/Shaders/Common/SharedData.hlsli:96](https://github.com/doodlum/skyrim-community-shaders/blob/dev/skyrim-community-shaders/build/ALL/aio/Shaders/Common/SharedData.hlsli#L96)
 
 **No matching C++ struct found**
 
@@ -2277,7 +2276,7 @@ DEBUG INFORMATION (hidden):
 
 ### HLSL `WetnessEffectsSettings` (SharedData.hlsli)
 
-**HLSL File:** [skyrim-community-shaders/build/ALL/aio/Shaders/Common/SharedData.hlsli:107](https://github.com/doodlum/skyrim-community-shaders/blob/dev/skyrim-community-shaders/build/ALL/aio/Shaders/Common/SharedData.hlsli#L107)
+**HLSL File:** [skyrim-community-shaders/build/ALL/aio/Shaders/Common/SharedData.hlsli:108](https://github.com/doodlum/skyrim-community-shaders/blob/dev/skyrim-community-shaders/build/ALL/aio/Shaders/Common/SharedData.hlsli#L108)
 
 **No matching C++ struct found**
 
@@ -2288,7 +2287,7 @@ DEBUG INFORMATION (hidden):
 
 ### HLSL `SkylightingSettings` (SharedData.hlsli)
 
-**HLSL File:** [skyrim-community-shaders/build/ALL/aio/Shaders/Common/SharedData.hlsli:162](https://github.com/doodlum/skyrim-community-shaders/blob/dev/skyrim-community-shaders/build/ALL/aio/Shaders/Common/SharedData.hlsli#L162)
+**HLSL File:** [skyrim-community-shaders/build/ALL/aio/Shaders/Common/SharedData.hlsli:163](https://github.com/doodlum/skyrim-community-shaders/blob/dev/skyrim-community-shaders/build/ALL/aio/Shaders/Common/SharedData.hlsli#L163)
 
 **No matching C++ struct found**
 
@@ -2299,7 +2298,7 @@ DEBUG INFORMATION (hidden):
 
 ### HLSL `CloudShadowsSettings` (SharedData.hlsli)
 
-**HLSL File:** [skyrim-community-shaders/build/ALL/aio/Shaders/Common/SharedData.hlsli:181](https://github.com/doodlum/skyrim-community-shaders/blob/dev/skyrim-community-shaders/build/ALL/aio/Shaders/Common/SharedData.hlsli#L181)
+**HLSL File:** [skyrim-community-shaders/build/ALL/aio/Shaders/Common/SharedData.hlsli:182](https://github.com/doodlum/skyrim-community-shaders/blob/dev/skyrim-community-shaders/build/ALL/aio/Shaders/Common/SharedData.hlsli#L182)
 
 **No matching C++ struct found**
 
@@ -2310,7 +2309,7 @@ DEBUG INFORMATION (hidden):
 
 ### HLSL `LODBlendingSettings` (SharedData.hlsli)
 
-**HLSL File:** [skyrim-community-shaders/build/ALL/aio/Shaders/Common/SharedData.hlsli:187](https://github.com/doodlum/skyrim-community-shaders/blob/dev/skyrim-community-shaders/build/ALL/aio/Shaders/Common/SharedData.hlsli#L187)
+**HLSL File:** [skyrim-community-shaders/build/ALL/aio/Shaders/Common/SharedData.hlsli:188](https://github.com/doodlum/skyrim-community-shaders/blob/dev/skyrim-community-shaders/build/ALL/aio/Shaders/Common/SharedData.hlsli#L188)
 
 **No matching C++ struct found**
 
@@ -2321,7 +2320,7 @@ DEBUG INFORMATION (hidden):
 
 ### HLSL `HairSpecularSettings` (SharedData.hlsli)
 
-**HLSL File:** [skyrim-community-shaders/build/ALL/aio/Shaders/Common/SharedData.hlsli:199](https://github.com/doodlum/skyrim-community-shaders/blob/dev/skyrim-community-shaders/build/ALL/aio/Shaders/Common/SharedData.hlsli#L199)
+**HLSL File:** [skyrim-community-shaders/build/ALL/aio/Shaders/Common/SharedData.hlsli:200](https://github.com/doodlum/skyrim-community-shaders/blob/dev/skyrim-community-shaders/build/ALL/aio/Shaders/Common/SharedData.hlsli#L200)
 
 **No matching C++ struct found**
 
@@ -2332,7 +2331,7 @@ DEBUG INFORMATION (hidden):
 
 ### HLSL `TerrainVariationSettings` (SharedData.hlsli)
 
-**HLSL File:** [skyrim-community-shaders/build/ALL/aio/Shaders/Common/SharedData.hlsli:222](https://github.com/doodlum/skyrim-community-shaders/blob/dev/skyrim-community-shaders/build/ALL/aio/Shaders/Common/SharedData.hlsli#L222)
+**HLSL File:** [skyrim-community-shaders/build/ALL/aio/Shaders/Common/SharedData.hlsli:223](https://github.com/doodlum/skyrim-community-shaders/blob/dev/skyrim-community-shaders/build/ALL/aio/Shaders/Common/SharedData.hlsli#L223)
 
 **No matching C++ struct found**
 
@@ -2343,7 +2342,7 @@ DEBUG INFORMATION (hidden):
 
 ### HLSL `IBLSettings` (SharedData.hlsli)
 
-**HLSL File:** [skyrim-community-shaders/build/ALL/aio/Shaders/Common/SharedData.hlsli:229](https://github.com/doodlum/skyrim-community-shaders/blob/dev/skyrim-community-shaders/build/ALL/aio/Shaders/Common/SharedData.hlsli#L229)
+**HLSL File:** [skyrim-community-shaders/build/ALL/aio/Shaders/Common/SharedData.hlsli:230](https://github.com/doodlum/skyrim-community-shaders/blob/dev/skyrim-community-shaders/build/ALL/aio/Shaders/Common/SharedData.hlsli#L230)
 
 **No matching C++ struct found**
 
@@ -2354,7 +2353,7 @@ DEBUG INFORMATION (hidden):
 
 ### HLSL `ExtendedTranslucencySettings` (SharedData.hlsli)
 
-**HLSL File:** [skyrim-community-shaders/build/ALL/aio/Shaders/Common/SharedData.hlsli:249](https://github.com/doodlum/skyrim-community-shaders/blob/dev/skyrim-community-shaders/build/ALL/aio/Shaders/Common/SharedData.hlsli#L249)
+**HLSL File:** [skyrim-community-shaders/build/ALL/aio/Shaders/Common/SharedData.hlsli:250](https://github.com/doodlum/skyrim-community-shaders/blob/dev/skyrim-community-shaders/build/ALL/aio/Shaders/Common/SharedData.hlsli#L250)
 
 **No matching C++ struct found**
 
@@ -2365,7 +2364,7 @@ DEBUG INFORMATION (hidden):
 
 ### HLSL `LinearLightingSettings` (SharedData.hlsli)
 
-**HLSL File:** [skyrim-community-shaders/build/ALL/aio/Shaders/Common/SharedData.hlsli:257](https://github.com/doodlum/skyrim-community-shaders/blob/dev/skyrim-community-shaders/build/ALL/aio/Shaders/Common/SharedData.hlsli#L257)
+**HLSL File:** [skyrim-community-shaders/build/ALL/aio/Shaders/Common/SharedData.hlsli:258](https://github.com/doodlum/skyrim-community-shaders/blob/dev/skyrim-community-shaders/build/ALL/aio/Shaders/Common/SharedData.hlsli#L258)
 
 **No matching C++ struct found**
 
@@ -2376,7 +2375,7 @@ DEBUG INFORMATION (hidden):
 
 ### HLSL `ENBSettings` (SharedData.hlsli)
 
-**HLSL File:** [skyrim-community-shaders/build/ALL/aio/Shaders/Common/SharedData.hlsli:280](https://github.com/doodlum/skyrim-community-shaders/blob/dev/skyrim-community-shaders/build/ALL/aio/Shaders/Common/SharedData.hlsli#L280)
+**HLSL File:** [skyrim-community-shaders/build/ALL/aio/Shaders/Common/SharedData.hlsli:281](https://github.com/doodlum/skyrim-community-shaders/blob/dev/skyrim-community-shaders/build/ALL/aio/Shaders/Common/SharedData.hlsli#L281)
 
 **No matching C++ struct found**
 
@@ -2387,7 +2386,7 @@ DEBUG INFORMATION (hidden):
 
 ### HLSL `TerrainBlendingSettings` (SharedData.hlsli)
 
-**HLSL File:** [skyrim-community-shaders/build/ALL/aio/Shaders/Common/SharedData.hlsli:420](https://github.com/doodlum/skyrim-community-shaders/blob/dev/skyrim-community-shaders/build/ALL/aio/Shaders/Common/SharedData.hlsli#L420)
+**HLSL File:** [skyrim-community-shaders/build/ALL/aio/Shaders/Common/SharedData.hlsli:421](https://github.com/doodlum/skyrim-community-shaders/blob/dev/skyrim-community-shaders/build/ALL/aio/Shaders/Common/SharedData.hlsli#L421)
 
 **No matching C++ struct found**
 
@@ -2398,7 +2397,7 @@ DEBUG INFORMATION (hidden):
 
 ### HLSL `ExponentialHeightFogSettings` (SharedData.hlsli)
 
-**HLSL File:** [skyrim-community-shaders/build/ALL/aio/Shaders/Common/SharedData.hlsli:446](https://github.com/doodlum/skyrim-community-shaders/blob/dev/skyrim-community-shaders/build/ALL/aio/Shaders/Common/SharedData.hlsli#L446)
+**HLSL File:** [skyrim-community-shaders/build/ALL/aio/Shaders/Common/SharedData.hlsli:447](https://github.com/doodlum/skyrim-community-shaders/blob/dev/skyrim-community-shaders/build/ALL/aio/Shaders/Common/SharedData.hlsli#L447)
 
 **No matching C++ struct found**
 
@@ -2409,7 +2408,7 @@ DEBUG INFORMATION (hidden):
 
 ### HLSL `TruePBRSettings` (SharedData.hlsli)
 
-**HLSL File:** [skyrim-community-shaders/build/ALL/aio/Shaders/Common/SharedData.hlsli:485](https://github.com/doodlum/skyrim-community-shaders/blob/dev/skyrim-community-shaders/build/ALL/aio/Shaders/Common/SharedData.hlsli#L485)
+**HLSL File:** [skyrim-community-shaders/build/ALL/aio/Shaders/Common/SharedData.hlsli:486](https://github.com/doodlum/skyrim-community-shaders/blob/dev/skyrim-community-shaders/build/ALL/aio/Shaders/Common/SharedData.hlsli#L486)
 
 **No matching C++ struct found**
 
@@ -2420,7 +2419,7 @@ DEBUG INFORMATION (hidden):
 
 ### HLSL `SkinData` (SharedData.hlsli)
 
-**HLSL File:** [skyrim-community-shaders/build/ALL/aio/Shaders/Common/SharedData.hlsli:493](https://github.com/doodlum/skyrim-community-shaders/blob/dev/skyrim-community-shaders/build/ALL/aio/Shaders/Common/SharedData.hlsli#L493)
+**HLSL File:** [skyrim-community-shaders/build/ALL/aio/Shaders/Common/SharedData.hlsli:494](https://github.com/doodlum/skyrim-community-shaders/blob/dev/skyrim-community-shaders/build/ALL/aio/Shaders/Common/SharedData.hlsli#L494)
 
 **No matching C++ struct found**
 
@@ -2431,7 +2430,7 @@ DEBUG INFORMATION (hidden):
 
 ### HLSL `HorizonFixSettings` (SharedData.hlsli)
 
-**HLSL File:** [skyrim-community-shaders/build/ALL/aio/Shaders/Common/SharedData.hlsli:504](https://github.com/doodlum/skyrim-community-shaders/blob/dev/skyrim-community-shaders/build/ALL/aio/Shaders/Common/SharedData.hlsli#L504)
+**HLSL File:** [skyrim-community-shaders/build/ALL/aio/Shaders/Common/SharedData.hlsli:505](https://github.com/doodlum/skyrim-community-shaders/blob/dev/skyrim-community-shaders/build/ALL/aio/Shaders/Common/SharedData.hlsli#L505)
 
 **No matching C++ struct found**
 
@@ -2442,7 +2441,7 @@ DEBUG INFORMATION (hidden):
 
 ### HLSL `PhysSkyData` (SharedData.hlsli)
 
-**HLSL File:** [skyrim-community-shaders/build/ALL/aio/Shaders/Common/SharedData.hlsli:510](https://github.com/doodlum/skyrim-community-shaders/blob/dev/skyrim-community-shaders/build/ALL/aio/Shaders/Common/SharedData.hlsli#L510)
+**HLSL File:** [skyrim-community-shaders/build/ALL/aio/Shaders/Common/SharedData.hlsli:511](https://github.com/doodlum/skyrim-community-shaders/blob/dev/skyrim-community-shaders/build/ALL/aio/Shaders/Common/SharedData.hlsli#L511)
 
 **No matching C++ struct found**
 
@@ -2453,7 +2452,7 @@ DEBUG INFORMATION (hidden):
 
 ### HLSL `RainRefractionSettings` (SharedData.hlsli)
 
-**HLSL File:** [skyrim-community-shaders/build/ALL/aio/Shaders/Common/SharedData.hlsli:594](https://github.com/doodlum/skyrim-community-shaders/blob/dev/skyrim-community-shaders/build/ALL/aio/Shaders/Common/SharedData.hlsli#L594)
+**HLSL File:** [skyrim-community-shaders/build/ALL/aio/Shaders/Common/SharedData.hlsli:595](https://github.com/doodlum/skyrim-community-shaders/blob/dev/skyrim-community-shaders/build/ALL/aio/Shaders/Common/SharedData.hlsli#L595)
 
 **No matching C++ struct found**
 
@@ -2464,7 +2463,7 @@ DEBUG INFORMATION (hidden):
 
 ### HLSL `ViewAtmosphereSettings` (SharedData.hlsli)
 
-**HLSL File:** [skyrim-community-shaders/build/ALL/aio/Shaders/Common/SharedData.hlsli:426](https://github.com/doodlum/skyrim-community-shaders/blob/dev/skyrim-community-shaders/build/ALL/aio/Shaders/Common/SharedData.hlsli#L426)
+**HLSL File:** [skyrim-community-shaders/build/ALL/aio/Shaders/Common/SharedData.hlsli:427](https://github.com/doodlum/skyrim-community-shaders/blob/dev/skyrim-community-shaders/build/ALL/aio/Shaders/Common/SharedData.hlsli#L427)
 
 **No matching C++ struct found**
 
@@ -2475,7 +2474,7 @@ DEBUG INFORMATION (hidden):
 
 ### HLSL `ProceduralSunSettings` (SharedData.hlsli)
 
-**HLSL File:** [skyrim-community-shaders/build/ALL/aio/Shaders/Common/SharedData.hlsli:605](https://github.com/doodlum/skyrim-community-shaders/blob/dev/skyrim-community-shaders/build/ALL/aio/Shaders/Common/SharedData.hlsli#L605)
+**HLSL File:** [skyrim-community-shaders/build/ALL/aio/Shaders/Common/SharedData.hlsli:606](https://github.com/doodlum/skyrim-community-shaders/blob/dev/skyrim-community-shaders/build/ALL/aio/Shaders/Common/SharedData.hlsli#L606)
 
 **No matching C++ struct found**
 
@@ -2486,7 +2485,7 @@ DEBUG INFORMATION (hidden):
 
 ### HLSL `ProceduralAuroraSettings` (SharedData.hlsli)
 
-**HLSL File:** [skyrim-community-shaders/build/ALL/aio/Shaders/Common/SharedData.hlsli:622](https://github.com/doodlum/skyrim-community-shaders/blob/dev/skyrim-community-shaders/build/ALL/aio/Shaders/Common/SharedData.hlsli#L622)
+**HLSL File:** [skyrim-community-shaders/build/ALL/aio/Shaders/Common/SharedData.hlsli:623](https://github.com/doodlum/skyrim-community-shaders/blob/dev/skyrim-community-shaders/build/ALL/aio/Shaders/Common/SharedData.hlsli#L623)
 
 **No matching C++ struct found**
 
@@ -3006,7 +3005,7 @@ DEBUG INFORMATION (hidden):
 
 ## HLSL `BorderCB` (border.cs.hlsl)
 
-**HLSL File:** [skyrim-community-shaders/build/ALL/aio/Shaders/PostProcessing/Border/border.cs.hlsl:7](https://github.com/doodlum/skyrim-community-shaders/blob/dev/skyrim-community-shaders/build/ALL/aio/Shaders/PostProcessing/Border/border.cs.hlsl#L7)
+**HLSL File:** [skyrim-community-shaders/build/ALL/aio/Shaders/PostProcessing/Border/border.cs.hlsl:6](https://github.com/doodlum/skyrim-community-shaders/blob/dev/skyrim-community-shaders/build/ALL/aio/Shaders/PostProcessing/Border/border.cs.hlsl#L6)
 
 **No matching C++ struct found**
 
