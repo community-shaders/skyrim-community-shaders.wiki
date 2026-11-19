@@ -2,7 +2,7 @@
 DEBUG INFORMATION (hidden):
 -->
 
-# Buffer Table (generated on 2026-11-19 14:59:44)
+# Buffer Table (generated on 2026-11-19 15:00:23)
 
 |Register|Feature|                     Type                     |                      Name                      |                                                                                                                                               File                                                                                                                                               |Shaders|                                 Struct Analysis                                |
 |--------|-------|----------------------------------------------|------------------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-------|--------------------------------------------------------------------------------|
@@ -1083,7 +1083,7 @@ DEBUG INFORMATION (hidden):
 |   u0   |       |             `RWTexture3D<float4>`            |               RWCloudAmbientSweep              |                                [skyrim-community-shaders/build/ALL/aio/Shaders/PhysicalSky/CloudAmbient.hlsli:26](https://github.com/doodlum/skyrim-community-shaders/blob/dev/skyrim-community-shaders/build/ALL/aio/Shaders/PhysicalSky/CloudAmbient.hlsli#L26)                                | P+V+VR|                                                                                |
 |   u0   |       |             `RWTexture3D<float4>`            |               RWCloudAmbientView0              |                                [skyrim-community-shaders/build/ALL/aio/Shaders/PhysicalSky/CloudAmbient.hlsli:20](https://github.com/doodlum/skyrim-community-shaders/blob/dev/skyrim-community-shaders/build/ALL/aio/Shaders/PhysicalSky/CloudAmbient.hlsli#L20)                                | P+V+VR|                                                                                |
 |   u0   |       |             `RWTexture2D<float4>`            |                RWCloudShadowMean               |                             [skyrim-community-shaders/build/ALL/aio/Shaders/PhysicalSky/Volumetrics.cs.hlsl:1690](https://github.com/doodlum/skyrim-community-shaders/blob/dev/skyrim-community-shaders/build/ALL/aio/Shaders/PhysicalSky/Volumetrics.cs.hlsl#L1690)                             | P+V+VR|                                                                                |
-|   u0   |       |             `RWTexture3D<float4>`            |                      RWLUT                     |                [skyrim-community-shaders/build/ALL/aio/Shaders/PostProcessing/ColorGrading/colorgrading.hlsl:855](https://github.com/doodlum/skyrim-community-shaders/blob/dev/skyrim-community-shaders/build/ALL/aio/Shaders/PostProcessing/ColorGrading/colorgrading.hlsl#L855)                | P+V+VR|                                                                                |
+|   u0   |       |             `RWTexture3D<float4>`            |                      RWLUT                     |                [skyrim-community-shaders/build/ALL/aio/Shaders/PostProcessing/ColorGrading/colorgrading.hlsl:786](https://github.com/doodlum/skyrim-community-shaders/blob/dev/skyrim-community-shaders/build/ALL/aio/Shaders/PostProcessing/ColorGrading/colorgrading.hlsl#L786)                | P+V+VR|                                                                                |
 |   u0   |       |             `RWTexture3D<float>`             |                 RWShadowVolume                 |                              [skyrim-community-shaders/build/ALL/aio/Shaders/PhysicalSky/Volumetrics.cs.hlsl:380](https://github.com/doodlum/skyrim-community-shaders/blob/dev/skyrim-community-shaders/build/ALL/aio/Shaders/PhysicalSky/Volumetrics.cs.hlsl#L380)                              | P+V+VR|                                                                                |
 |   u0   |       |             `RWTexture2D<float2>`            |                  RWTexAperture                 |                 [skyrim-community-shaders/build/ALL/aio/Shaders/PostProcessing/PhysicalGlare/aperture.cs.hlsl:27](https://github.com/doodlum/skyrim-community-shaders/blob/dev/skyrim-community-shaders/build/ALL/aio/Shaders/PostProcessing/PhysicalGlare/aperture.cs.hlsl#L27)                 | P+V+VR|                                                                                |
 |   u0   |       |             `RWTexture2D<float2>`            |                  RWTexAperture                 |                  [skyrim-community-shaders/build/ALL/aio/Shaders/PostProcessing/PhysicalGlare/tearfilm.cs.hlsl:4](https://github.com/doodlum/skyrim-community-shaders/blob/dev/skyrim-community-shaders/build/ALL/aio/Shaders/PostProcessing/PhysicalGlare/tearfilm.cs.hlsl#L4)                  | P+V+VR|                                                                                |
@@ -4455,19 +4455,6 @@ DEBUG INFORMATION (hidden):
 ### Summary:
 
 *   Total HLSL Fields: 2
-*   Status: Unmatched
-
-***
-
-## HLSL `ColorGradingVSOutput` (colorgrading.hlsl)
-
-**HLSL File:** [skyrim-community-shaders/build/ALL/aio/Shaders/PostProcessing/ColorGrading/colorgrading.hlsl:798](https://github.com/doodlum/skyrim-community-shaders/blob/dev/skyrim-community-shaders/build/ALL/aio/Shaders/PostProcessing/ColorGrading/colorgrading.hlsl#L798)
-
-**No matching C++ struct found**
-
-### Summary:
-
-*   Total HLSL Fields: 6
 *   Status: Unmatched
 
 ***
