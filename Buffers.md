@@ -2,7 +2,7 @@
 DEBUG INFORMATION (hidden):
 -->
 
-# Buffer Table (generated on 2026-11-26 11:46:23)
+# Buffer Table (generated on 2026-11-26 11:48:17)
 
 |Register|Feature|                     Type                     |                      Name                      |                                                                                                                                               File                                                                                                                                               |Shaders|                                 Struct Analysis                                |
 |--------|-------|----------------------------------------------|------------------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-------|--------------------------------------------------------------------------------|
@@ -3669,7 +3669,7 @@ DEBUG INFORMATION (hidden):
 
 ## HLSL `ISTAA_NeighborTap` (ISTemporalAA.hlsl)
 
-**HLSL File:** [skyrim-community-shaders/build/ALL/aio/Shaders/ISTemporalAA.hlsl:111](https://github.com/doodlum/skyrim-community-shaders/blob/dev/skyrim-community-shaders/build/ALL/aio/Shaders/ISTemporalAA.hlsl#L111)
+**HLSL File:** [skyrim-community-shaders/build/ALL/aio/Shaders/ISTemporalAA.hlsl:108](https://github.com/doodlum/skyrim-community-shaders/blob/dev/skyrim-community-shaders/build/ALL/aio/Shaders/ISTemporalAA.hlsl#L108)
 
 **No matching C++ struct found**
 
