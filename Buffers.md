@@ -2,7 +2,7 @@
 DEBUG INFORMATION (hidden):
 -->
 
-# Buffer Table (generated on 2026-12-02 10:56:29)
+# Buffer Table (generated on 2026-12-02 10:58:52)
 
 |Register|Feature|                     Type                     |                      Name                      |                                                                                                                                               File                                                                                                                                               |Shaders|                                 Struct Analysis                                |
 |--------|-------|----------------------------------------------|------------------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-------|--------------------------------------------------------------------------------|
@@ -4119,6 +4119,19 @@ DEBUG INFORMATION (hidden):
 ### Summary:
 
 *   Total HLSL Fields: 25
+*   Status: Unmatched
+
+***
+
+## HLSL `DiffuseIBLTerms` (IBL.hlsli)
+
+**HLSL File:** [skyrim-community-shaders/build/ALL/aio/Shaders/IBL/IBL.hlsli:136](https://github.com/doodlum/skyrim-community-shaders/blob/dev/skyrim-community-shaders/build/ALL/aio/Shaders/IBL/IBL.hlsli#L136)
+
+**No matching C++ struct found**
+
+### Summary:
+
+*   Total HLSL Fields: 2
 *   Status: Unmatched
 
 ***
