@@ -2,7 +2,7 @@
 DEBUG INFORMATION (hidden):
 -->
 
-# Buffer Table (generated on 2026-12-02 22:35:55)
+# Buffer Table (generated on 2026-12-02 22:47:00)
 
 |Register|Feature|                     Type                     |                      Name                      |                                                                                                                                               File                                                                                                                                               |Shaders|                                 Struct Analysis                                |
 |--------|-------|----------------------------------------------|------------------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-------|--------------------------------------------------------------------------------|
@@ -1201,6 +1201,7 @@ DEBUG INFORMATION (hidden):
 |   u4   |       |         `RWStructuredBuffer<Bundle>`         |                   OutBundles                   |                [skyrim-community-shaders/build/ALL/aio/Shaders/PostProcessing/PhysicalLensFlare/flare.cs.hlsl:18](https://github.com/doodlum/skyrim-community-shaders/blob/dev/skyrim-community-shaders/build/ALL/aio/Shaders/PostProcessing/PhysicalLensFlare/flare.cs.hlsl#L18)                | P+V+VR|                                                                                |
 |   u4   |       |         `RWStructuredBuffer<float2>`         |               OutPupilCoordinates              |                [skyrim-community-shaders/build/ALL/aio/Shaders/PostProcessing/PhysicalLensFlare/flare.cs.hlsl:38](https://github.com/doodlum/skyrim-community-shaders/blob/dev/skyrim-community-shaders/build/ALL/aio/Shaders/PostProcessing/PhysicalLensFlare/flare.cs.hlsl#L38)                | P+V+VR|                                                                                |
 |   u4   |       |          `RWStructuredBuffer<uint>`          |                  PlanRequests                  |              [skyrim-community-shaders/build/ALL/aio/Shaders/PostProcessing/PhysicalLensFlare/planning.cs.hlsl:6](https://github.com/doodlum/skyrim-community-shaders/blob/dev/skyrim-community-shaders/build/ALL/aio/Shaders/PostProcessing/PhysicalLensFlare/planning.cs.hlsl#L6)              | P+V+VR|                                                                                |
+|   u4   |       |  `RWStructuredBuffer<CloudReflectionLayer>`  |             RWCloudReflectionLower             |                             [skyrim-community-shaders/build/ALL/aio/Shaders/PhysicalSky/CloudReflection.hlsli:22](https://github.com/doodlum/skyrim-community-shaders/blob/dev/skyrim-community-shaders/build/ALL/aio/Shaders/PhysicalSky/CloudReflection.hlsli#L22)                             | P+V+VR|          [Unmatched](#hlsl-cloudreflectionlayer-cloudreflectionhlsli)          |
 |   u4   |       |             `RWTexture2D<float4>`            |               RWLightningChannels              |                               [skyrim-community-shaders/build/ALL/aio/Shaders/PhysicalSky/LightningView.hlsli:13](https://github.com/doodlum/skyrim-community-shaders/blob/dev/skyrim-community-shaders/build/ALL/aio/Shaders/PhysicalSky/LightningView.hlsli#L13)                               | P+V+VR|                                                                                |
 |   u4   |       |             `RWTexture2D<float4>`            |                RWTexFilteredLum                |                                    [skyrim-community-shaders/build/ALL/aio/Shaders/PhysicalSky/CloudBlur.hlsli:8](https://github.com/doodlum/skyrim-community-shaders/blob/dev/skyrim-community-shaders/build/ALL/aio/Shaders/PhysicalSky/CloudBlur.hlsli#L8)                                    | P+V+VR|                                                                                |
 |   u4   |       |              `RWTexture2D<uint>`             |                  RWUpperTiles                  |                              [skyrim-community-shaders/build/ALL/aio/Shaders/PhysicalSky/UpperCloudTiles.hlsli:5](https://github.com/doodlum/skyrim-community-shaders/blob/dev/skyrim-community-shaders/build/ALL/aio/Shaders/PhysicalSky/UpperCloudTiles.hlsli#L5)                              | P+V+VR|                                                                                |
@@ -4262,6 +4263,32 @@ DEBUG INFORMATION (hidden):
 ### Summary:
 
 *   Total HLSL Fields: 7
+*   Status: Unmatched
+
+***
+
+## HLSL `CloudReflectionLayer` (CloudReflection.hlsli)
+
+**HLSL File:** [skyrim-community-shaders/build/ALL/aio/Shaders/PhysicalSky/CloudReflection.hlsli:14](https://github.com/doodlum/skyrim-community-shaders/blob/dev/skyrim-community-shaders/build/ALL/aio/Shaders/PhysicalSky/CloudReflection.hlsli#L14)
+
+**No matching C++ struct found**
+
+### Summary:
+
+*   Total HLSL Fields: 5
+*   Status: Unmatched
+
+***
+
+## HLSL `CloudReflectionRay` (CloudReflection.hlsli)
+
+**HLSL File:** [skyrim-community-shaders/build/ALL/aio/Shaders/PhysicalSky/CloudReflection.hlsli:89](https://github.com/doodlum/skyrim-community-shaders/blob/dev/skyrim-community-shaders/build/ALL/aio/Shaders/PhysicalSky/CloudReflection.hlsli#L89)
+
+**No matching C++ struct found**
+
+### Summary:
+
+*   Total HLSL Fields: 6
 *   Status: Unmatched
 
 ***
