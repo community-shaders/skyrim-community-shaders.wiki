@@ -2,7 +2,7 @@
 DEBUG INFORMATION (hidden):
 -->
 
-# Buffer Table (generated on 2026-12-09 10:35:40)
+# Buffer Table (generated on 2026-12-09 16:07:10)
 
 |Register|Feature|                     Type                     |                      Name                      |                                                                                                                                               File                                                                                                                                               |Shaders|                                 Struct Analysis                                |
 |--------|-------|----------------------------------------------|------------------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-------|--------------------------------------------------------------------------------|
@@ -3839,7 +3839,7 @@ DEBUG INFORMATION (hidden):
 
 ## HLSL `FuzzLTC` (PBRMath.hlsli)
 
-**HLSL File:** [skyrim-community-shaders/build/ALL/aio/Shaders/Common/PBRMath.hlsli:255](https://github.com/doodlum/skyrim-community-shaders/blob/dev/skyrim-community-shaders/build/ALL/aio/Shaders/Common/PBRMath.hlsli#L255)
+**HLSL File:** [skyrim-community-shaders/build/ALL/aio/Shaders/Common/PBRMath.hlsli:242](https://github.com/doodlum/skyrim-community-shaders/blob/dev/skyrim-community-shaders/build/ALL/aio/Shaders/Common/PBRMath.hlsli#L242)
 
 **No matching C++ struct found**
 
@@ -3852,7 +3852,7 @@ DEBUG INFORMATION (hidden):
 
 ## HLSL `FuzzLayer` (PBRMath.hlsli)
 
-**HLSL File:** [skyrim-community-shaders/build/ALL/aio/Shaders/Common/PBRMath.hlsli:265](https://github.com/doodlum/skyrim-community-shaders/blob/dev/skyrim-community-shaders/build/ALL/aio/Shaders/Common/PBRMath.hlsli#L265)
+**HLSL File:** [skyrim-community-shaders/build/ALL/aio/Shaders/Common/PBRMath.hlsli:252](https://github.com/doodlum/skyrim-community-shaders/blob/dev/skyrim-community-shaders/build/ALL/aio/Shaders/Common/PBRMath.hlsli#L252)
 
 **No matching C++ struct found**
 
