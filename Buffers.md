@@ -2,7 +2,7 @@
 DEBUG INFORMATION (hidden):
 -->
 
-# Buffer Table (generated on 2026-12-07 20:07:58)
+# Buffer Table (generated on 2026-12-09 10:35:40)
 
 |Register|Feature|                     Type                     |                      Name                      |                                                                                                                                               File                                                                                                                                               |Shaders|                                 Struct Analysis                                |
 |--------|-------|----------------------------------------------|------------------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-------|--------------------------------------------------------------------------------|
@@ -4138,7 +4138,7 @@ DEBUG INFORMATION (hidden):
 
 ## HLSL `ClusterAABB` (Common.hlsli)
 
-**HLSL File:** [skyrim-community-shaders/build/ALL/aio/Shaders/LightLimitFix/Common.hlsli:25](https://github.com/doodlum/skyrim-community-shaders/blob/dev/skyrim-community-shaders/build/ALL/aio/Shaders/LightLimitFix/Common.hlsli#L25)
+**HLSL File:** [skyrim-community-shaders/build/ALL/aio/Shaders/LightLimitFix/Common.hlsli:26](https://github.com/doodlum/skyrim-community-shaders/blob/dev/skyrim-community-shaders/build/ALL/aio/Shaders/LightLimitFix/Common.hlsli#L26)
 
 **No matching C++ struct found**
 
@@ -4151,7 +4151,7 @@ DEBUG INFORMATION (hidden):
 
 ## HLSL `Light` (Common.hlsli)
 
-**HLSL File:** [skyrim-community-shaders/build/ALL/aio/Shaders/LightLimitFix/Common.hlsli:38](https://github.com/doodlum/skyrim-community-shaders/blob/dev/skyrim-community-shaders/build/ALL/aio/Shaders/LightLimitFix/Common.hlsli#L38)
+**HLSL File:** [skyrim-community-shaders/build/ALL/aio/Shaders/LightLimitFix/Common.hlsli:39](https://github.com/doodlum/skyrim-community-shaders/blob/dev/skyrim-community-shaders/build/ALL/aio/Shaders/LightLimitFix/Common.hlsli#L39)
 
 **No matching C++ struct found**
 
@@ -4164,7 +4164,7 @@ DEBUG INFORMATION (hidden):
 
 ## HLSL `LightGrid` (Common.hlsli)
 
-**HLSL File:** [skyrim-community-shaders/build/ALL/aio/Shaders/LightLimitFix/Common.hlsli:31](https://github.com/doodlum/skyrim-community-shaders/blob/dev/skyrim-community-shaders/build/ALL/aio/Shaders/LightLimitFix/Common.hlsli#L31)
+**HLSL File:** [skyrim-community-shaders/build/ALL/aio/Shaders/LightLimitFix/Common.hlsli:32](https://github.com/doodlum/skyrim-community-shaders/blob/dev/skyrim-community-shaders/build/ALL/aio/Shaders/LightLimitFix/Common.hlsli#L32)
 
 **No matching C++ struct found**
 
