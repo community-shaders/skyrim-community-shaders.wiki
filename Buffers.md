@@ -2,7 +2,7 @@
 DEBUG INFORMATION (hidden):
 -->
 
-# Buffer Table (generated on 2026-12-10 03:43:31)
+# Buffer Table (generated on 2026-12-10 08:42:55)
 
 |Register|Feature|                     Type                     |                      Name                      |                                                                                                                                               File                                                                                                                                               |Shaders|                                 Struct Analysis                                |
 |--------|-------|----------------------------------------------|------------------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-------|--------------------------------------------------------------------------------|
@@ -4731,6 +4731,19 @@ DEBUG INFORMATION (hidden):
 ### Summary:
 
 *   Total HLSL Fields: 1
+*   Status: Unmatched
+
+***
+
+## HLSL `ShadowColumn` (TerrainShadows.hlsli)
+
+**HLSL File:** [skyrim-community-shaders/build/ALL/aio/Shaders/TerrainShadows/TerrainShadows.hlsli:28](https://github.com/doodlum/skyrim-community-shaders/blob/dev/skyrim-community-shaders/build/ALL/aio/Shaders/TerrainShadows/TerrainShadows.hlsli#L28)
+
+**No matching C++ struct found**
+
+### Summary:
+
+*   Total HLSL Fields: 4
 *   Status: Unmatched
 
 ***
