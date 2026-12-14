@@ -2,7 +2,7 @@
 DEBUG INFORMATION (hidden):
 -->
 
-# Buffer Table (generated on 2026-12-14 17:18:48)
+# Buffer Table (generated on 2026-12-14 20:03:34)
 
 |Register|Feature|                     Type                     |                      Name                      |                                                                                                                                               File                                                                                                                                               |Shaders|                                 Struct Analysis                                |
 |--------|-------|----------------------------------------------|------------------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-------|--------------------------------------------------------------------------------|
@@ -2406,7 +2406,7 @@ DEBUG INFORMATION (hidden):
 *   Total HLSL Fields: 7
 *   Status: Unmatched
 
-### HLSL `HorizonFixSettings` (SharedData.hlsli)
+### HLSL `ExtendedHorizonSettings` (SharedData.hlsli)
 
 **HLSL File:** [skyrim-community-shaders/build/ALL/aio/Shaders/Common/SharedData.hlsli:505](https://github.com/doodlum/skyrim-community-shaders/blob/dev/skyrim-community-shaders/build/ALL/aio/Shaders/Common/SharedData.hlsli#L505)
 
