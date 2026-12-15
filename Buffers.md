@@ -2,7 +2,7 @@
 DEBUG INFORMATION (hidden):
 -->
 
-# Buffer Table (generated on 2026-12-14 20:03:34)
+# Buffer Table (generated on 2026-12-15 09:39:54)
 
 |Register|Feature|                     Type                     |                      Name                      |                                                                                                                                               File                                                                                                                                               |Shaders|                                 Struct Analysis                                |
 |--------|-------|----------------------------------------------|------------------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-------|--------------------------------------------------------------------------------|
@@ -3743,14 +3743,14 @@ DEBUG INFORMATION (hidden):
 
 ### Summary:
 
-*   Total HLSL Fields: 14
+*   Total HLSL Fields: 15
 *   Status: Unmatched
 
 ***
 
 ## HLSL `IndirectContext` (LightingCommon.hlsli)
 
-**HLSL File:** [skyrim-community-shaders/build/ALL/aio/Shaders/Common/LightingCommon.hlsli:35](https://github.com/doodlum/skyrim-community-shaders/blob/dev/skyrim-community-shaders/build/ALL/aio/Shaders/Common/LightingCommon.hlsli#L35)
+**HLSL File:** [skyrim-community-shaders/build/ALL/aio/Shaders/Common/LightingCommon.hlsli:36](https://github.com/doodlum/skyrim-community-shaders/blob/dev/skyrim-community-shaders/build/ALL/aio/Shaders/Common/LightingCommon.hlsli#L36)
 
 **No matching C++ struct found**
 
@@ -3763,7 +3763,7 @@ DEBUG INFORMATION (hidden):
 
 ## HLSL `DirectLightingOutput` (LightingCommon.hlsli)
 
-**HLSL File:** [skyrim-community-shaders/build/ALL/aio/Shaders/Common/LightingCommon.hlsli:42](https://github.com/doodlum/skyrim-community-shaders/blob/dev/skyrim-community-shaders/build/ALL/aio/Shaders/Common/LightingCommon.hlsli#L42)
+**HLSL File:** [skyrim-community-shaders/build/ALL/aio/Shaders/Common/LightingCommon.hlsli:43](https://github.com/doodlum/skyrim-community-shaders/blob/dev/skyrim-community-shaders/build/ALL/aio/Shaders/Common/LightingCommon.hlsli#L43)
 
 **No matching C++ struct found**
 
@@ -3776,7 +3776,7 @@ DEBUG INFORMATION (hidden):
 
 ## HLSL `IndirectLobeWeights` (LightingCommon.hlsli)
 
-**HLSL File:** [skyrim-community-shaders/build/ALL/aio/Shaders/Common/LightingCommon.hlsli:52](https://github.com/doodlum/skyrim-community-shaders/blob/dev/skyrim-community-shaders/build/ALL/aio/Shaders/Common/LightingCommon.hlsli#L52)
+**HLSL File:** [skyrim-community-shaders/build/ALL/aio/Shaders/Common/LightingCommon.hlsli:53](https://github.com/doodlum/skyrim-community-shaders/blob/dev/skyrim-community-shaders/build/ALL/aio/Shaders/Common/LightingCommon.hlsli#L53)
 
 **No matching C++ struct found**
 
@@ -3789,7 +3789,7 @@ DEBUG INFORMATION (hidden):
 
 ## HLSL `MaterialProperties` (LightingCommon.hlsli)
 
-**HLSL File:** [skyrim-community-shaders/build/ALL/aio/Shaders/Common/LightingCommon.hlsli:74](https://github.com/doodlum/skyrim-community-shaders/blob/dev/skyrim-community-shaders/build/ALL/aio/Shaders/Common/LightingCommon.hlsli#L74)
+**HLSL File:** [skyrim-community-shaders/build/ALL/aio/Shaders/Common/LightingCommon.hlsli:75](https://github.com/doodlum/skyrim-community-shaders/blob/dev/skyrim-community-shaders/build/ALL/aio/Shaders/Common/LightingCommon.hlsli#L75)
 
 **No matching C++ struct found**
 
@@ -3815,7 +3815,7 @@ DEBUG INFORMATION (hidden):
 
 ## HLSL `FuzzLTC` (PBRMath.hlsli)
 
-**HLSL File:** [skyrim-community-shaders/build/ALL/aio/Shaders/Common/PBRMath.hlsli:319](https://github.com/doodlum/skyrim-community-shaders/blob/dev/skyrim-community-shaders/build/ALL/aio/Shaders/Common/PBRMath.hlsli#L319)
+**HLSL File:** [skyrim-community-shaders/build/ALL/aio/Shaders/Common/PBRMath.hlsli:331](https://github.com/doodlum/skyrim-community-shaders/blob/dev/skyrim-community-shaders/build/ALL/aio/Shaders/Common/PBRMath.hlsli#L331)
 
 **No matching C++ struct found**
 
@@ -3828,7 +3828,7 @@ DEBUG INFORMATION (hidden):
 
 ## HLSL `FuzzLayer` (PBRMath.hlsli)
 
-**HLSL File:** [skyrim-community-shaders/build/ALL/aio/Shaders/Common/PBRMath.hlsli:329](https://github.com/doodlum/skyrim-community-shaders/blob/dev/skyrim-community-shaders/build/ALL/aio/Shaders/Common/PBRMath.hlsli#L329)
+**HLSL File:** [skyrim-community-shaders/build/ALL/aio/Shaders/Common/PBRMath.hlsli:341](https://github.com/doodlum/skyrim-community-shaders/blob/dev/skyrim-community-shaders/build/ALL/aio/Shaders/Common/PBRMath.hlsli#L341)
 
 **No matching C++ struct found**
 
