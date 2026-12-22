@@ -2,7 +2,7 @@
 DEBUG INFORMATION (hidden):
 -->
 
-# Buffer Table (generated on 2026-12-22 05:52:30)
+# Buffer Table (generated on 2026-12-22 12:07:14)
 
 |Register|Feature|                     Type                     |                      Name                      |                                                                                                                                               File                                                                                                                                               |Shaders|                                 Struct Analysis                                |
 |--------|-------|----------------------------------------------|------------------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-------|--------------------------------------------------------------------------------|
@@ -186,7 +186,7 @@ DEBUG INFORMATION (hidden):
 |   b9   |       |                   `cbuffer`                  |               PreviousBonesBuffer              |                                           [skyrim-community-shaders/build/ALL/aio/Shaders/Common/Skinned.hlsli:4](https://github.com/doodlum/skyrim-community-shaders/blob/dev/skyrim-community-shaders/build/ALL/aio/Shaders/Common/Skinned.hlsli#L4)                                           | P+V+VR|               [Unmatched](#hlsl-previousbonesbuffer-skinnedhlsli)              |
 |   s0   |       |                `SamplerState`                |                  AlbedoSampler                 |                                      [skyrim-community-shaders/build/ALL/aio/Shaders/ISLightingComposite.hlsl:11](https://github.com/doodlum/skyrim-community-shaders/blob/dev/skyrim-community-shaders/build/ALL/aio/Shaders/ISLightingComposite.hlsl#L11)                                      | P+V+VR|                                                                                |
 |   s0   |       |                `SamplerState`                |                 ApertureSampler                |                    [skyrim-community-shaders/build/ALL/aio/Shaders/PostProcessing/PhysicalLensFlare/beam.hlsl:13](https://github.com/doodlum/skyrim-community-shaders/blob/dev/skyrim-community-shaders/build/ALL/aio/Shaders/PostProcessing/PhysicalLensFlare/beam.hlsl#L13)                    | P+V+VR|                                                                                |
-|   s0   |       |                `SamplerState`                |                   BakeSampler                  |                    [skyrim-community-shaders/build/ALL/aio/Shaders/ExtendedMaterials/TerrainVTLodBake.ps.hlsl:24](https://github.com/doodlum/skyrim-community-shaders/blob/dev/skyrim-community-shaders/build/ALL/aio/Shaders/ExtendedMaterials/TerrainVTLodBake.ps.hlsl#L24)                    | P+V+VR|                                                                                |
+|   s0   |       |                `SamplerState`                |                   BakeSampler                  |                    [skyrim-community-shaders/build/ALL/aio/Shaders/ExtendedMaterials/TerrainVTLodBake.ps.hlsl:25](https://github.com/doodlum/skyrim-community-shaders/blob/dev/skyrim-community-shaders/build/ALL/aio/Shaders/ExtendedMaterials/TerrainVTLodBake.ps.hlsl#L25)                    | P+V+VR|                                                                                |
 |   s0   |       |                `SamplerState`                |                  BokehSampler                  |                [skyrim-community-shaders/build/ALL/aio/Shaders/PostProcessing/LensFlare/lensflare\_fft.cs.hlsl:26](https://github.com/doodlum/skyrim-community-shaders/blob/dev/skyrim-community-shaders/build/ALL/aio/Shaders/PostProcessing/LensFlare/lensflare_fft.cs.hlsl#L26)                | P+V+VR|                                                                                |
 |   s0   |       |                `SamplerState`                |                  ClampSampler                  |                                  [skyrim-community-shaders/build/ALL/aio/Shaders/PhysicalSky/LocalNdf.cs.hlsl:17](https://github.com/doodlum/skyrim-community-shaders/blob/dev/skyrim-community-shaders/build/ALL/aio/Shaders/PhysicalSky/LocalNdf.cs.hlsl#L17)                                  | P+V+VR|                                                                                |
 |   s0   |       |                `SamplerState`                |                  ColorSampler                  |                            [skyrim-community-shaders/build/ALL/aio/Shaders/PostProcessing/Camera/camera.hlsli:13](https://github.com/doodlum/skyrim-community-shaders/blob/dev/skyrim-community-shaders/build/ALL/aio/Shaders/PostProcessing/Camera/camera.hlsli#L13)                            | P+V+VR|                                                                                |
@@ -3843,7 +3843,7 @@ DEBUG INFORMATION (hidden):
 
 ## HLSL `LandscapeBlend` (Lighting.hlsl)
 
-**HLSL File:** [skyrim-community-shaders/build/ALL/aio/Shaders/Lighting.hlsl:1082](https://github.com/doodlum/skyrim-community-shaders/blob/dev/skyrim-community-shaders/build/ALL/aio/Shaders/Lighting.hlsl#L1082)
+**HLSL File:** [skyrim-community-shaders/build/ALL/aio/Shaders/Lighting.hlsl:1091](https://github.com/doodlum/skyrim-community-shaders/blob/dev/skyrim-community-shaders/build/ALL/aio/Shaders/Lighting.hlsl#L1091)
 
 **No matching C++ struct found**
 
@@ -3856,7 +3856,7 @@ DEBUG INFORMATION (hidden):
 
 ## HLSL `VTBakeOutput` (Lighting.hlsl)
 
-**HLSL File:** [skyrim-community-shaders/build/ALL/aio/Shaders/Lighting.hlsl:1195](https://github.com/doodlum/skyrim-community-shaders/blob/dev/skyrim-community-shaders/build/ALL/aio/Shaders/Lighting.hlsl#L1195)
+**HLSL File:** [skyrim-community-shaders/build/ALL/aio/Shaders/Lighting.hlsl:1204](https://github.com/doodlum/skyrim-community-shaders/blob/dev/skyrim-community-shaders/build/ALL/aio/Shaders/Lighting.hlsl#L1204)
 
 **No matching C++ struct found**
 
@@ -4415,7 +4415,7 @@ DEBUG INFORMATION (hidden):
 
 ## HLSL `VSOut` (TerrainVTLodBake.ps.hlsl)
 
-**HLSL File:** [skyrim-community-shaders/build/ALL/aio/Shaders/ExtendedMaterials/TerrainVTLodBake.ps.hlsl:26](https://github.com/doodlum/skyrim-community-shaders/blob/dev/skyrim-community-shaders/build/ALL/aio/Shaders/ExtendedMaterials/TerrainVTLodBake.ps.hlsl#L26)
+**HLSL File:** [skyrim-community-shaders/build/ALL/aio/Shaders/ExtendedMaterials/TerrainVTLodBake.ps.hlsl:27](https://github.com/doodlum/skyrim-community-shaders/blob/dev/skyrim-community-shaders/build/ALL/aio/Shaders/ExtendedMaterials/TerrainVTLodBake.ps.hlsl#L27)
 
 **No matching C++ struct found**
 
@@ -4428,7 +4428,7 @@ DEBUG INFORMATION (hidden):
 
 ## HLSL `PSOut` (TerrainVTLodBake.ps.hlsl)
 
-**HLSL File:** [skyrim-community-shaders/build/ALL/aio/Shaders/ExtendedMaterials/TerrainVTLodBake.ps.hlsl:47](https://github.com/doodlum/skyrim-community-shaders/blob/dev/skyrim-community-shaders/build/ALL/aio/Shaders/ExtendedMaterials/TerrainVTLodBake.ps.hlsl#L47)
+**HLSL File:** [skyrim-community-shaders/build/ALL/aio/Shaders/ExtendedMaterials/TerrainVTLodBake.ps.hlsl:48](https://github.com/doodlum/skyrim-community-shaders/blob/dev/skyrim-community-shaders/build/ALL/aio/Shaders/ExtendedMaterials/TerrainVTLodBake.ps.hlsl#L48)
 
 **No matching C++ struct found**
 
