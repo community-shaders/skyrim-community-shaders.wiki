@@ -2,7 +2,7 @@
 DEBUG INFORMATION (hidden):
 -->
 
-# Buffer Table (generated on 2026-12-24 19:42:31)
+# Buffer Table (generated on 2026-12-25 08:28:17)
 
 |Register|Feature|                     Type                     |                      Name                      |                                                                                                                                               File                                                                                                                                               |Shaders|                                 Struct Analysis                                |
 |--------|-------|----------------------------------------------|------------------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-------|--------------------------------------------------------------------------------|
@@ -3873,7 +3873,7 @@ DEBUG INFORMATION (hidden):
 
 ## HLSL `LandscapeBlend` (Lighting.hlsl)
 
-**HLSL File:** [skyrim-community-shaders/build/ALL/aio/Shaders/Lighting.hlsl:1092](https://github.com/doodlum/skyrim-community-shaders/blob/dev/skyrim-community-shaders/build/ALL/aio/Shaders/Lighting.hlsl#L1092)
+**HLSL File:** [skyrim-community-shaders/build/ALL/aio/Shaders/Lighting.hlsl:1150](https://github.com/doodlum/skyrim-community-shaders/blob/dev/skyrim-community-shaders/build/ALL/aio/Shaders/Lighting.hlsl#L1150)
 
 **No matching C++ struct found**
 
@@ -3886,7 +3886,7 @@ DEBUG INFORMATION (hidden):
 
 ## HLSL `VTBakeOutput` (Lighting.hlsl)
 
-**HLSL File:** [skyrim-community-shaders/build/ALL/aio/Shaders/Lighting.hlsl:1205](https://github.com/doodlum/skyrim-community-shaders/blob/dev/skyrim-community-shaders/build/ALL/aio/Shaders/Lighting.hlsl#L1205)
+**HLSL File:** [skyrim-community-shaders/build/ALL/aio/Shaders/Lighting.hlsl:1263](https://github.com/doodlum/skyrim-community-shaders/blob/dev/skyrim-community-shaders/build/ALL/aio/Shaders/Lighting.hlsl#L1263)
 
 **No matching C++ struct found**
 
@@ -5327,9 +5327,35 @@ DEBUG INFORMATION (hidden):
 
 ***
 
+## HLSL `WallRainLayer` (WetnessEffects.hlsli)
+
+**HLSL File:** [skyrim-community-shaders/build/ALL/aio/Shaders/WetnessEffects/WetnessEffects.hlsli:363](https://github.com/doodlum/skyrim-community-shaders/blob/dev/skyrim-community-shaders/build/ALL/aio/Shaders/WetnessEffects/WetnessEffects.hlsli#L363)
+
+**No matching C++ struct found**
+
+### Summary:
+
+*   Total HLSL Fields: 9
+*   Status: Unmatched
+
+***
+
+## HLSL `WallRainSum` (WetnessEffects.hlsli)
+
+**HLSL File:** [skyrim-community-shaders/build/ALL/aio/Shaders/WetnessEffects/WetnessEffects.hlsli:403](https://github.com/doodlum/skyrim-community-shaders/blob/dev/skyrim-community-shaders/build/ALL/aio/Shaders/WetnessEffects/WetnessEffects.hlsli#L403)
+
+**No matching C++ struct found**
+
+### Summary:
+
+*   Total HLSL Fields: 2
+*   Status: Unmatched
+
+***
+
 ## HLSL `WallRainState` (WetnessEffects.hlsli)
 
-**HLSL File:** [skyrim-community-shaders/build/ALL/aio/Shaders/WetnessEffects/WetnessEffects.hlsli:467](https://github.com/doodlum/skyrim-community-shaders/blob/dev/skyrim-community-shaders/build/ALL/aio/Shaders/WetnessEffects/WetnessEffects.hlsli#L467)
+**HLSL File:** [skyrim-community-shaders/build/ALL/aio/Shaders/WetnessEffects/WetnessEffects.hlsli:475](https://github.com/doodlum/skyrim-community-shaders/blob/dev/skyrim-community-shaders/build/ALL/aio/Shaders/WetnessEffects/WetnessEffects.hlsli#L475)
 
 **No matching C++ struct found**
 
@@ -5342,7 +5368,7 @@ DEBUG INFORMATION (hidden):
 
 ## HLSL `SurfaceWetnessState` (WetnessEffects.hlsli)
 
-**HLSL File:** [skyrim-community-shaders/build/ALL/aio/Shaders/WetnessEffects/WetnessEffects.hlsli:570](https://github.com/doodlum/skyrim-community-shaders/blob/dev/skyrim-community-shaders/build/ALL/aio/Shaders/WetnessEffects/WetnessEffects.hlsli#L570)
+**HLSL File:** [skyrim-community-shaders/build/ALL/aio/Shaders/WetnessEffects/WetnessEffects.hlsli:620](https://github.com/doodlum/skyrim-community-shaders/blob/dev/skyrim-community-shaders/build/ALL/aio/Shaders/WetnessEffects/WetnessEffects.hlsli#L620)
 
 **No matching C++ struct found**
 
