@@ -2,7 +2,7 @@
 DEBUG INFORMATION (hidden):
 -->
 
-# Buffer Table (generated on 2026-12-25 17:04:04)
+# Buffer Table (generated on 2026-12-26 11:51:19)
 
 |Register|Feature|                     Type                     |                      Name                      |                                                                                                                                               File                                                                                                                                               |Shaders|                                 Struct Analysis                                |
 |--------|-------|----------------------------------------------|------------------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-------|--------------------------------------------------------------------------------|
@@ -4395,7 +4395,7 @@ DEBUG INFORMATION (hidden):
 
 ## HLSL `TerrainHeightBlend` (ExtendedMaterialsTerrain.hlsli)
 
-**HLSL File:** [skyrim-community-shaders/build/ALL/aio/Shaders/ExtendedMaterials/ExtendedMaterialsTerrain.hlsli:132](https://github.com/doodlum/skyrim-community-shaders/blob/dev/skyrim-community-shaders/build/ALL/aio/Shaders/ExtendedMaterials/ExtendedMaterialsTerrain.hlsli#L132)
+**HLSL File:** [skyrim-community-shaders/build/ALL/aio/Shaders/ExtendedMaterials/ExtendedMaterialsTerrain.hlsli:152](https://github.com/doodlum/skyrim-community-shaders/blob/dev/skyrim-community-shaders/build/ALL/aio/Shaders/ExtendedMaterials/ExtendedMaterialsTerrain.hlsli#L152)
 
 **No matching C++ struct found**
 
@@ -4408,7 +4408,7 @@ DEBUG INFORMATION (hidden):
 
 ## HLSL `TerrainHeightUnits` (ExtendedMaterialsTerrain.hlsli)
 
-**HLSL File:** [skyrim-community-shaders/build/ALL/aio/Shaders/ExtendedMaterials/ExtendedMaterialsTerrain.hlsli:322](https://github.com/doodlum/skyrim-community-shaders/blob/dev/skyrim-community-shaders/build/ALL/aio/Shaders/ExtendedMaterials/ExtendedMaterialsTerrain.hlsli#L322)
+**HLSL File:** [skyrim-community-shaders/build/ALL/aio/Shaders/ExtendedMaterials/ExtendedMaterialsTerrain.hlsli:342](https://github.com/doodlum/skyrim-community-shaders/blob/dev/skyrim-community-shaders/build/ALL/aio/Shaders/ExtendedMaterials/ExtendedMaterialsTerrain.hlsli#L342)
 
 **No matching C++ struct found**
 
@@ -4421,7 +4421,7 @@ DEBUG INFORMATION (hidden):
 
 ## HLSL `TerrainParallaxView` (ExtendedMaterialsTerrain.hlsli)
 
-**HLSL File:** [skyrim-community-shaders/build/ALL/aio/Shaders/ExtendedMaterials/ExtendedMaterialsTerrain.hlsli:345](https://github.com/doodlum/skyrim-community-shaders/blob/dev/skyrim-community-shaders/build/ALL/aio/Shaders/ExtendedMaterials/ExtendedMaterialsTerrain.hlsli#L345)
+**HLSL File:** [skyrim-community-shaders/build/ALL/aio/Shaders/ExtendedMaterials/ExtendedMaterialsTerrain.hlsli:365](https://github.com/doodlum/skyrim-community-shaders/blob/dev/skyrim-community-shaders/build/ALL/aio/Shaders/ExtendedMaterials/ExtendedMaterialsTerrain.hlsli#L365)
 
 **No matching C++ struct found**
 
